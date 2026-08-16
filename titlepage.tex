@@ -1,0 +1,130 @@
+% ============================================================
+% titlepage.tex — صفحه عنوان کتاب
+% ============================================================
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % --- پس‌زمینه ---
+  \fill[PageBg] (current page.south west) rectangle (current page.north east);
+  
+  % --- نوار بالایی طلایی ---
+  \fill[GoldAccent] 
+    ([yshift=-5mm]current page.north west) rectangle 
+    ([yshift=-8mm]current page.north east);
+  
+  % --- کادر اصلی نیمه‌بالا ---
+  \fill[NavyMain] 
+    ([yshift=-15mm]current page.north west) rectangle 
+    ([yshift=-95mm]current page.north east);
+  
+  % --- الگوی هندسی تزئینی ---
+  \foreach \i in {0,1,...,15} {
+    \draw[white, opacity=0.03, line width=0.5pt] 
+      ([xshift=\i*12mm, yshift=-15mm]current page.north west) -- 
+      ([xshift=\i*12mm, yshift=-95mm]current page.north west);
+  }
+  \foreach \i in {0,1,...,6} {
+    \draw[white, opacity=0.03, line width=0.5pt] 
+      ([yshift=-15mm-\i*12mm]current page.north west) -- 
+      ([yshift=-15mm-\i*12mm]current page.north east);
+  }
+  
+  % --- عنوان اصلی ---
+  \node[anchor=center, text=white, text width=140mm, align=center] 
+    at ([yshift=-40mm]current page.north) {
+      {\fontsize{24}{30}\selectfont\bfseries\rl{نهاد انتخابات}}\\[8pt]
+      {\fontsize{18}{24}\selectfont\rl{در جمهوری اسلامی ایران}}
+    };
+  
+  % --- زیرعنوان ---
+  \node[anchor=center, text=GoldAccent, text width=130mm, align=center] 
+    at ([yshift=-72mm]current page.north) {
+      {\fontsize{12}{16}\selectfont\rl{%
+        مفهوم‌شناسی، مدل ارزیابی کیفیت نهادی، و تحلیل تاریخی-تطبیقی%
+      }}
+    };
+  
+  % --- خط طلایی جداکننده ---
+  \draw[GoldAccent, line width=2pt] 
+    ([xshift=30mm, yshift=-85mm]current page.north west) -- 
+    ([xshift=-30mm, yshift=-85mm]current page.north east);
+  
+  % --- نوار طلایی پایین بخش تیره ---
+  \fill[GoldAccent] 
+    ([yshift=-95mm]current page.north west) rectangle 
+    ([yshift=-98mm]current page.north east);
+  
+  % --- بخش میانی: توضیحات ---
+  \node[anchor=center, text=NavyMain, text width=120mm, align=center] 
+    at ([yshift=-120mm]current page.north) {
+      {\fontsize{10}{14}\selectfont\rl{%
+        بررسی ابعاد نظری، حقوقی، تاریخی و جامعه‌شناختی انتخابات\\[4pt]
+        با ارائه مدل چندسطحی ارزیابی کیفیت نهادی\\[4pt]
+        و دوره‌شناسی تحلیلی از ۱۳۵۸ تا ۱۴۰۳%
+      }}
+    };
+  
+  % --- عناصر تزئینی میانی ---
+  \node[GoldAccent, font=\fontsize{14}{14}\selectfont] 
+    at ([yshift=-145mm]current page.north) {$\diamond\quad\diamond\quad\diamond$};
+  
+  % --- نام نویسنده/پژوهشگر ---
+  \node[anchor=center, text=WarmGray, text width=120mm, align=center] 
+    at ([yshift=-165mm]current page.north) {
+      {\fontsize{11}{15}\selectfont\rl{%
+        پژوهش و تدوین%
+      }}\\[6pt]
+      {\fontsize{13}{17}\selectfont\bfseries\color{NavyMain}\rl{%
+        مهدی سالم%
+      }}
+    };
+  
+  % --- نوار پایینی ---
+  \fill[NavyMain] 
+    (current page.south west) rectangle 
+    ([yshift=18mm]current page.south east);
+  
+  % --- خط طلایی بالای نوار پایین ---
+  \fill[GoldAccent] 
+    ([yshift=18mm]current page.south west) rectangle 
+    ([yshift=21mm]current page.south east);
+  
+  % --- تاریخ انتشار ---
+  \node[anchor=center, text=white] 
+    at ([yshift=9mm]current page.south) {
+      {\fontsize{10}{12}\selectfont\rl{تابستان ۱۴۰۵}}
+    };
+
+\end{tikzpicture}
+\end{titlepage}
+
+% --- صفحه حقوقی ---
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+  {\large\bfseries\color{NavyMain} \rl{نهاد انتخابات در جمهوری اسلامی ایران}}\\[10pt]
+  {\color{WarmGray}\rl{مفهوم‌شناسی، مدل ارزیابی کیفیت نهادی، و تحلیل تاریخی-تطبیقی}}\\[30pt]
+  {\small\color{WarmGray}
+    \rl{حروف‌چینی با \lr{\XePersian} و \lr{\LaTeX}}\\[5pt]
+    \rl{فونت متن: پارسی متن}\\[5pt]
+    \rl{قطع: وزیری}\\[20pt]
+    \rl{تابستان ۱۴۰۵ هجری شمسی}\\[20pt]
+    \rl{پژوهش و تدوین: مهدی سالم}\\[5pt]
+    \rl{ریچموند هیل، انتاریو، کانادا}
+  }
+\end{center}
+\vspace*{\fill}
+\newpage
+
+% --- صفحه تقدیم ---
+\thispagestyle{empty}
+\vspace*{\fill}
+\begin{center}
+  {\large\itshape\color{NavyMain}
+    \rl{تقدیم به ایرانی آزاد، آباد، مشارکتی و توزیع‌شده،}\\[8pt]
+    \rl{ایرانی که در آن تکثر و رواداری و هم‌فهمیِ جمعی}\\[8pt]
+    \rl{جایگزین یکسان‌سازی و حذف و سرکوب شده باشد.}
+  }
+\end{center}
+\vspace*{\fill}
+\newpage

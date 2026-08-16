@@ -1,0 +1,427 @@
+% ============================================================
+% preamble.tex — تنظیمات اصلی کتاب
+% نهاد انتخابات در جمهوری اسلامی ایران
+% ============================================================
+
+% --- اندازه کاغذ وزیری ---
+\documentclass[11pt, openany]{book}
+\usepackage[
+  paperwidth=176mm,
+  paperheight=225mm,
+  inner=22mm,
+  outer=18mm,
+  top=20mm,
+  bottom=22mm,
+  headheight=14pt
+]{geometry}
+
+% --- بسته‌های پایه ---
+\usepackage{amsmath, amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{etoolbox}
+\usepackage{calc}
+\usepackage{microtype}
+
+% --- رنگ‌ها ---
+\usepackage[dvipsnames, svgnames, x11names]{xcolor}
+
+% پالت رنگی اصلی کتاب
+\definecolor{NavyMain}{HTML}{1B3A5C}
+\definecolor{GoldAccent}{HTML}{C8A951}
+\definecolor{DeepRed}{HTML}{8B1A1A}
+\definecolor{ForestGreen}{HTML}{2D5F2D}
+\definecolor{WarmGray}{HTML}{6B6B6B}
+\definecolor{LightCream}{HTML}{FFF8E7}
+\definecolor{LightBlue}{HTML}{E8F0FE}
+\definecolor{LightGold}{HTML}{FFF5D4}
+\definecolor{LightRed}{HTML}{FDE8E8}
+\definecolor{LightGreen}{HTML}{E8F5E8}
+\definecolor{PageBg}{HTML}{FEFCF5}
+\definecolor{ChapterBg}{HTML}{1B3A5C}
+\definecolor{SectionColor}{HTML}{1B3A5C}
+\definecolor{SubsectionColor}{HTML}{8B1A1A}
+
+% --- TikZ و pgfplots ---
+\usepackage{tikz}
+\usetikzlibrary{
+  arrows.meta,
+  calc,
+  decorations.pathreplacing,
+  decorations.markings,
+  shapes.geometric,
+  shapes.multipart,
+  positioning,
+  fit,
+  backgrounds,
+  shadows.blur,
+  patterns,
+  matrix,
+  mindmap,
+  trees
+}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+% --- کادرهای رنگی ---
+\usepackage[most]{tcolorbox}
+\tcbuselibrary{breakable, skins, theorems}
+
+% --- هایپرلینک ---
+\usepackage[
+  colorlinks=true,
+  linkcolor=NavyMain,
+  citecolor=DeepRed,
+  urlcolor=ForestGreen,
+  bookmarks=true,
+  bookmarksnumbered=true
+]{hyperref}
+
+% --- مراجع ---
+\usepackage[
+  backend=biber,
+  style=authoryear,
+  sorting=nyt,
+  maxbibnames=99,
+  giveninits=true
+]{biblatex}
+\addbibresource{references.bib}
+
+% --- نمایه (ایندکس) ---
+\usepackage{imakeidx}
+\makeindex[title={نمایه}]
+
+% --- فونت‌ها (قبل از xepersian) ---
+\usepackage{fontspec}
+
+% --- XePersian (باید بلافاصله بعد از fontspec و پیش از تنظیم فونت‌ها بارگذاری شود) ---
+\usepackage{xepersian}
+
+% ============================================================
+% سازوکار ایمن انتخاب فونت (Font Fallback)
+% ------------------------------------------------------------
+% کتاب برای فونت اصلی «Parsi Matn» طراحی شده است. در صورتی که این
+% فونت روی سیستمِ کامپایل نصب باشد، دقیقاً همان استفاده می‌شود.
+% اگر نصب نباشد (مثلاً در محیط توسعه یا سیستم‌های دیگر)، به‌طور خودکار
+% و بدون خطا به خانواده «Vazirmatn» (که کیفیت تایپوگرافیک بالایی برای
+% فارسی دارد و معمولاً در دسترس‌تر است) سوییچ می‌کند تا کامپایل کتاب
+% هرگز متوقف نشود. برای فعال‌سازی فونت نهایی مورد نظر مؤلف، کافی است
+% «Parsi Matn» روی سیستم نصب شود.
+% ============================================================
+\makeatletter
+\newif\ifParsiMatnAvailable
+\IfFontExistsTF{Parsi Matn}{\ParsiMatnAvailabletrue}{\ParsiMatnAvailablefalse}
+\makeatother
+
+\ifParsiMatnAvailable
+  % --- فونت اصلی: پارسی متن ---
+  \settextfont[
+    Scale=1.0,
+    BoldFont={Parsi Matn},
+    BoldFeatures={FakeBold=1.5}
+  ]{Parsi Matn}
+  \setdigitfont{Parsi Matn}
+\else
+  % --- فونت جایگزین: وزیرمتن (در صورت نبود Parsi Matn) ---
+  \PackageWarning{preamble}{فونت «Parsi Matn» یافت نشد؛ به‌صورت خودکار از «Vazirmatn» استفاده می‌شود.}
+  \settextfont[
+    Scale=1.0,
+    UprightFont={* Regular},
+    BoldFont={* Bold},
+    ItalicFont={* Regular},
+    BoldItalicFont={* Bold}
+  ]{Vazirmatn}
+  \setdigitfont[
+    UprightFont={* Regular},
+    BoldFont={* Bold}
+  ]{Vazirmatn}
+\fi
+
+\setlatintextfont[Scale=0.95]{Times New Roman}
+
+% --- فونت عناوین فصل و تزئینات (با همان سازوکار fallback) ---
+\IfFontExistsTF{IranNastaliq}{%
+  \defpersianfont\nastaliqfont[Scale=1.3]{IranNastaliq}
+}{%
+  \defpersianfont\nastaliqfont[Scale=1.15, UprightFont={* Black}]{Vazirmatn}
+}
+
+\IfFontExistsTF{IRTitr}{%
+  \defpersianfont\titrfont[Scale=1.1, BoldFont={IRTitr}, BoldFeatures={FakeBold=0}]{IRTitr}
+}{%
+  \defpersianfont\titrfont[Scale=1.05, UprightFont={* ExtraBold}, BoldFont={* Black}]{Vazirmatn}
+}
+
+\IfFontExistsTF{IRYekan}{%
+  \defpersianfont\yekanfont[Scale=0.95]{IRYekan}
+}{%
+  \defpersianfont\yekanfont[Scale=0.95, UprightFont={* Medium}]{Vazirmatn}
+}
+
+% ============================================================
+% طراحی عناوین فصل
+% ============================================================
+\titleformat{\chapter}[display]
+  {\normalfont\huge\bfseries\color{NavyMain}}
+  {%
+    \begin{tikzpicture}[remember picture, overlay]
+      \fill[NavyMain] (-2,-1.5) rectangle (\paperwidth+2, 2.5);
+      \node[anchor=east, text=GoldAccent, font=\fontsize{60}{60}\selectfont\bfseries] 
+        at (\textwidth+0.5, 0.5) {\rl{\thechapter}};
+      \node[anchor=east, text=white, font=\large] 
+        at (\textwidth+0.5, -0.5) {\rl{فصل}};
+      % خط طلایی تزئینی
+      \draw[GoldAccent, line width=1.5pt] (0,-1.5) -- (\textwidth+1,-1.5);
+    \end{tikzpicture}
+  }
+  {0pt}
+  {\vspace{1cm}\color{NavyMain}}
+
+\titleformat{\section}
+  {\normalfont\Large\bfseries\color{SectionColor}}
+  {\color{GoldAccent}\thesection\hspace{0.5em}{\color{GoldAccent}\rule[-2pt]{2pt}{14pt}}\hspace{0.5em}}
+  {0pt}
+  {}
+  [{\vspace{6pt}\color{GoldAccent}\titlerule[0.8pt]}]
+
+\titleformat{\subsection}
+  {\normalfont\large\bfseries\color{SubsectionColor}}
+  {\thesubsection\hspace{0.5em}}
+  {0pt}
+  {}
+
+\titleformat{\subsubsection}
+  {\normalfont\normalsize\bfseries\color{WarmGray}}
+  {\thesubsubsection\hspace{0.5em}}
+  {0pt}
+  {}
+
+% فاصله عناوین
+\titlespacing*{\chapter}{0pt}{-30pt}{40pt}
+\titlespacing*{\section}{0pt}{20pt plus 4pt minus 2pt}{10pt plus 2pt minus 2pt}
+\titlespacing*{\subsection}{0pt}{15pt plus 3pt minus 1pt}{8pt plus 2pt minus 1pt}
+
+% ============================================================
+% سربرگ و پابرگ
+% ============================================================
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\color{WarmGray}\leftmark}
+\fancyhead[RO]{\small\color{WarmGray}\rightmark}
+\fancyfoot[C]{%
+  \begin{tikzpicture}
+    \draw[GoldAccent, line width=0.5pt] (-2,0.3) -- (2,0.3);
+    \node[fill=white, text=NavyMain, font=\small\bfseries, inner sep=2pt] at (0,0.3) {\thepage};
+  \end{tikzpicture}
+}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% صفحه اول فصل
+\fancypagestyle{plain}{
+  \fancyhf{}
+  \fancyfoot[C]{%
+    \begin{tikzpicture}
+      \draw[GoldAccent, line width=0.5pt] (-2,0.3) -- (2,0.3);
+      \node[fill=white, text=NavyMain, font=\small\bfseries, inner sep=2pt] at (0,0.3) {\thepage};
+    \end{tikzpicture}
+  }
+  \renewcommand{\headrulewidth}{0pt}
+}
+
+% ============================================================
+% محیط‌های سفارشی (کادرها)
+% ============================================================
+
+% --- کادر تعریف ---
+\newtcolorbox{defbox}[1][]{
+  enhanced,
+  breakable,
+  colback=LightBlue,
+  colframe=NavyMain,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={\rl{#1}},
+  boxrule=1pt,
+  arc=3pt,
+  left=8pt, right=8pt,
+  top=6pt, bottom=6pt,
+  shadow={2pt}{-2pt}{0pt}{black!20},
+  before upper={\parindent=1em},
+}
+
+% --- کادر نکته ---
+\newtcolorbox{notebox}[1][نکته]{
+  enhanced,
+  breakable,
+  colback=LightGreen,
+  colframe=ForestGreen,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={\rl{#1}},
+  boxrule=0.8pt,
+  arc=3pt,
+  left=8pt, right=8pt,
+  top=6pt, bottom=6pt,
+  borderline west={3pt}{0pt}{ForestGreen},
+}
+
+% --- کادر هشدار ---
+\newtcolorbox{warningbox}[1][هشدار]{
+  enhanced,
+  breakable,
+  colback=LightRed,
+  colframe=DeepRed,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={\rl{#1}},
+  boxrule=0.8pt,
+  arc=3pt,
+  left=8pt, right=8pt,
+  top=6pt, bottom=6pt,
+  borderline west={3pt}{0pt}{DeepRed},
+}
+
+% --- کادر مثال ---
+\newtcolorbox{examplebox}[1][مثال]{
+  enhanced,
+  breakable,
+  colback=LightGold,
+  colframe=GoldAccent,
+  coltitle=NavyMain,
+  fonttitle=\bfseries,
+  title={\rl{#1}},
+  boxrule=0.8pt,
+  arc=3pt,
+  left=8pt, right=8pt,
+  top=6pt, bottom=6pt,
+}
+
+% --- کادر تحلیل ---
+\newtcolorbox{analysisbox}[1][تحلیل]{
+  enhanced,
+  breakable,
+  colback=white,
+  colframe=NavyMain,
+  coltitle=white,
+  fonttitle=\bfseries,
+  title={\rl{#1}},
+  boxrule=1.2pt,
+  arc=4pt,
+  left=10pt, right=10pt,
+  top=8pt, bottom=8pt,
+  shadow={2pt}{-2pt}{0pt}{NavyMain!15},
+  borderline north={3pt}{0pt}{GoldAccent},
+}
+
+% --- کادر نقل قول ---
+\newtcolorbox{quotebox}{
+  enhanced,
+  breakable,
+  colback=LightCream,
+  colframe=WarmGray,
+  boxrule=0pt,
+  arc=0pt,
+  left=15pt, right=10pt,
+  top=8pt, bottom=8pt,
+  borderline west={3pt}{0pt}{GoldAccent},
+  before upper={\itshape\parindent=0pt},
+}
+
+% --- کادر نقطه عطف ---
+\newtcolorbox{turningpoint}[1][نقطه عطف]{
+  enhanced,
+  breakable,
+  colback=LightRed!50,
+  colframe=DeepRed,
+  coltitle=white,
+  fonttitle=\bfseries\large,
+  title={\rl{#1}},
+  boxrule=1.5pt,
+  arc=5pt,
+  left=10pt, right=10pt,
+  top=8pt, bottom=8pt,
+  shadow={3pt}{-3pt}{0pt}{DeepRed!20},
+  borderline south={2pt}{0pt}{GoldAccent},
+}
+
+% ============================================================
+% دستورات سفارشی
+% ============================================================
+
+% واژه تخصصی با زیرنویس انگلیسی (و درج خودکار در نمایه)
+\newcommand{\term}[2]{%
+  \textbf{#1}\LTRfootnote{\lr{#2}}\index{#1@\textbf{#1} (\lr{#2})}%
+}
+
+% ارجاع به واژه در نمایه بدون درج زیرنویس (برای تکرارها)
+\newcommand{\termref}[1]{\index{#1}}
+
+% تاریخ شمسی
+\newcommand{\shamsi}[1]{\text{#1\,ش}}
+
+% تاکید
+\newcommand{\highlight}[1]{{\color{DeepRed}\textbf{#1}}}
+
+% خط جداکننده تزئینی
+\newcommand{\ornament}{%
+  \begin{center}
+    \begin{tikzpicture}
+      \draw[GoldAccent, line width=0.8pt] (0,0) -- (2,0);
+      \node[GoldAccent] at (2.5,0) {$\diamond$};
+      \draw[GoldAccent, line width=0.8pt] (3,0) -- (5,0);
+    \end{tikzpicture}
+  \end{center}
+}
+
+% فاصله بین پاراگراف‌ها
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\setlength{\parindent}{1.2em}
+
+% فاصله خطوط
+\onehalfspacing
+
+% ============================================================
+% تنظیمات لیست‌ها
+% ============================================================
+\setlist[itemize]{
+  rightmargin=1em,
+  itemsep=3pt,
+  parsep=1pt,
+  label={\color{GoldAccent}$\blacktriangleright$}
+}
+
+\setlist[itemize,2]{
+  label={\color{NavyMain}$\circ$}
+}
+
+\setlist[enumerate]{
+  rightmargin=1em,
+  itemsep=3pt,
+  parsep=1pt,
+}
+
+% ============================================================
+% تنظیمات جدول
+% ============================================================
+\newcommand{\tableheadercolor}{\rowcolor{NavyMain!10}}
+\renewcommand{\arraystretch}{1.4}
+
+% انواع ستون نسبتی برای جداولِ دوستونی و سه‌ستونیِ برچسب+شرح، تا ستونِ
+% برچسب (که معمولاً کوتاه‌تر است) عرضِ نامتناسبی از جدول را اشغال نکند.
+% مجموع ضرایب باید برابر با تعداد ستون‌های X در آن جدول باشد.
+\newcolumntype{Y}{>{\hsize=.75\hsize}X}  % ستون برچسبِ نسبتاً باریک
+\newcolumntype{Z}{>{\hsize=1.25\hsize}X} % ستون شرحِ نسبتاً عریض
+
+% ============================================================
+% پایان preamble
+% ============================================================

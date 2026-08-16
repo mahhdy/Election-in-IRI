@@ -1,0 +1,146 @@
+\contentsline {chapter}{پیشگفتار}{ح}{chapter*.2}%
+\contentsline {chapter}{چکیدهٔ تحلیلی و راهبردی}{د}{chapter*.3}%
+\contentsline {section}{۱. طرح مسئله و روش کار}{ذ}{section*.4}%
+\contentsline {section}{۲. نهاد انتخابات: مفهوم، الزامات، و گونه‌شناسی تجربی}{ر}{section*.4}%
+\contentsline {section}{۳. جایگاه نظریِ انتخابات در دموکراسی}{س}{section*.4}%
+\contentsline {section}{۴. مدل ارزیابی کیفیت نهادی انتخابات}{ش}{section*.4}%
+\contentsline {section}{۵. معماری حقوقی-نهادیِ انتخابات در ایران}{ض}{section*.4}%
+\contentsline {section}{۶. تاریخ مستند: از ۱۳۵۸ تا ۱۴۰۳}{ظ}{figure.0.1}%
+\contentsline {section}{۷. هفت عاملِ تحلیلیِ مؤثر بر کیفیت مشارکت}{غ}{figure.0.1}%
+\contentsline {section}{۸. دوره‌شناسیِ هفت‌گانه}{ق}{Item.7}%
+\contentsline {section}{۹. یافتهٔ محوری: نمره‌دهیِ هفت دوره}{ک}{figure.0.2}%
+\contentsline {section}{۱۰. آیا جمهوری اسلامی تمامیت‌خواه است؟}{گ}{figure.0.3}%
+\contentsline {section}{۱۱. مشارکت: ابزارِ مصادره یا میدانِ کشمکش؟}{ل}{figure.0.3}%
+\contentsline {section}{۱۲. جمع‌بندیِ نهایی و چشم‌انداز}{م}{figure.0.3}%
+\contentsline {part}{اول\hspace {1em}مبانی نظری و مفهومی}{1}{part.1}%
+\contentsline {chapter}{\numberline {1}مفهوم‌شناسی نهاد انتخابات}{2}{chapter.1}%
+\contentsline {section}{\numberline {1.1}تعریف نهاد انتخابات}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}سطح فردی-مشارکتی: ویژگی‌های رأی‌دهندهٔ آرمانی}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}عقلانیتِ محدودِ رأی‌دهنده و نقشِ نهادهای میانجی}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}چرا عقلانیتِ کامل، فرضی غیرواقع‌بینانه است}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}نقشِ نهادهای میانجی: در سطحِ فردی و سطحِ مدنی}{6}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}سطح نهادی-حقوقی-اداری: زنجیرهٔ کامل فرایند}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}سطح اجرا، نظارت و گزارش‌دهی}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}گونه‌شناسی تجربی: از الگوی اعلی تا نمایش صرف}{8}{section.1.6}%
+\contentsline {section}{\numberline {1.7}انتخابات به‌مثابهٔ نهادی چندلایه: جمع‌بندی و پیوند به فصل‌های بعد}{10}{section.1.7}%
+\contentsline {chapter}{\numberline {2}نظریه‌های دموکراسی و جایگاه انتخابات}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}دموکراسی حداقلیِ رویه‌ای: شومپیتر}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}چندسالاری: رابرت دال}{12}{section.2.2}%
+\contentsline {section}{\numberline {2.3}دموکراسی مشارکتی: کارول پیتمن}{12}{section.2.3}%
+\contentsline {section}{\numberline {2.4}دموکراسی مشورتی: یورگن هابرماس}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}دموکراسی معرفتی}{13}{section.2.5}%
+\contentsline {section}{\numberline {2.6}دموکراسی آگونیستی: شانتال موف}{13}{section.2.6}%
+\contentsline {section}{\numberline {2.7}جمع‌بندی مقایسه‌ای}{14}{section.2.7}%
+\contentsline {section}{\numberline {2.8}چهار کارکرد بنیادین انتخابات}{14}{section.2.8}%
+\contentsline {section}{\numberline {2.9}احزاب سیاسی: حلقهٔ مفقودهٔ سیاست‌ورزیِ مؤثر}{15}{section.2.9}%
+\contentsline {subsection}{\numberline {2.9.1}چرا احزاب اهمیت دارند: چهار کارکردِ تکمیلی}{16}{subsection.2.9.1}%
+\contentsline {subsection}{\numberline {2.9.2}غیابِ نظامِ حزبیِ کارکردی: پیامدی برای تحلیلِ ایران}{17}{subsection.2.9.2}%
+\contentsline {chapter}{\numberline {3}مدل ارزیابی کیفیت نهادی انتخابات}{18}{chapter.3}%
+\contentsline {section}{\numberline {3.1}چرا به یک مدل تازه نیاز است؟}{18}{section.3.1}%
+\contentsline {section}{\numberline {3.2}معماری مدل: پنج سطح، بیست شاخص}{19}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}شرح تفصیلی هر شاخص}{19}{subsection.3.2.1}%
+\contentsline {section}{\numberline {3.3}مقیاس نمره‌دهی}{19}{section.3.3}%
+\contentsline {section}{\numberline {3.4}فرمول تجمیع: چرا میانگین ساده کافی نیست}{19}{section.3.4}%
+\contentsline {section}{\numberline {3.5}مقایسه با شاخص‌های بین‌المللیِ موجود}{24}{section.3.5}%
+\contentsline {part}{دوم\hspace {1em}انتخابات در جمهوری اسلامی ایران}{25}{part.2}%
+\contentsline {chapter}{\numberline {4}ساختار حقوقی-نهادی انتخابات در جمهوری اسلامی ایران}{26}{chapter.4}%
+\contentsline {section}{\numberline {4.1}معماری قانون اساسی: اصول ناظر بر انتخابات}{26}{section.4.1}%
+\contentsline {section}{\numberline {4.2}شورای نگهبان: از نظارت تا صلاحیت‌سنجی}{28}{section.4.2}%
+\contentsline {section}{\numberline {4.3}وزارت کشور، فرمانداری‌ها، و هیئت‌های اجرایی}{29}{section.4.3}%
+\contentsline {section}{\numberline {4.4}مجلس شورای اسلامی: تصویب اعتبارنامه‌ها به‌مثابهٔ حلقهٔ پایانی}{29}{section.4.4}%
+\contentsline {section}{\numberline {4.5}نهادهای مکمل: مجمع تشخیص مصلحت نظام و دیوان عدالت اداری}{30}{section.4.5}%
+\contentsline {section}{\numberline {4.6}طیف نهادهای منتخب: تفاوت‌های نظارتی}{31}{section.4.6}%
+\contentsline {section}{\numberline {4.7}نقشهٔ کلی جریان نهادی}{31}{section.4.7}%
+\contentsline {chapter}{\numberline {5}تاریخ انتخابات در جمهوری اسلامی ایران (۱۳۵۸--۱۴۰۳)}{33}{chapter.5}%
+\contentsline {section}{\numberline {5.1}انتخابات ریاست‌جمهوری}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}مجلس شورای اسلامی}{35}{section.5.2}%
+\contentsline {section}{\numberline {5.3}مجلس خبرگان رهبری}{37}{section.5.3}%
+\contentsline {section}{\numberline {5.4}شوراهای اسلامی شهر و روستا}{38}{section.5.4}%
+\contentsline {section}{\numberline {5.5}همه‌پرسی‌های ملی}{38}{section.5.5}%
+\contentsline {section}{\numberline {5.6}جمع‌بندی: تصویر کلان چهار دهه}{39}{section.5.6}%
+\contentsline {chapter}{\numberline {6}تحلیل همه‌جانبه: جامعه، رسانه، تخلف، و دولت پنهان}{40}{chapter.6}%
+\contentsline {section}{\numberline {6.1}از بسیج توده‌ای تا مشارکت مدنی-سازمان‌یافته}{40}{section.6.1}%
+\contentsline {section}{\numberline {6.2}احزاب سیاسی در جمهوری اسلامی: میان تحمل و کنترل}{41}{section.6.2}%
+\contentsline {section}{\numberline {6.3}شرایط کلان زمینه‌ای: جنگ، تحریم، و بحران‌های فراگیر}{42}{section.6.3}%
+\contentsline {section}{\numberline {6.4}ظرفیت اجرایی حاکمیت}{43}{section.6.4}%
+\contentsline {section}{\numberline {6.5}رسانه‌ها، مناظره، و فضای گفتمانی عمومی}{43}{section.6.5}%
+\contentsline {section}{\numberline {6.6}تغلب، تخلف، و مهندسی انتخابات: مطالعات موردی}{43}{section.6.6}%
+\contentsline {section}{\numberline {6.7}مشارکت اعتراضی: رأی سفید، رأی باطل، و تحریم فعال}{45}{section.6.7}%
+\contentsline {section}{\numberline {6.8}دولت پنهان و نهادهای موازی}{45}{section.6.8}%
+\contentsline {section}{\numberline {6.9}گفتمان «انقلاب مخملی» و امنیتی‌سازی مشارکت}{46}{section.6.9}%
+\contentsline {section}{\numberline {6.10}جمع‌بندی: طیفی از الگوها، نه یک الگوی واحد}{47}{section.6.10}%
+\contentsline {chapter}{\numberline {7}دوره‌شناسی نهاد انتخابات در جمهوری اسلامی ایران}{48}{chapter.7}%
+\contentsline {section}{\numberline {7.1}نمودار خط زمان}{48}{section.7.1}%
+\contentsline {section}{\numberline {7.2}دورهٔ انقلابی (۱۳۵۸--۱۳۶۰)}{48}{section.7.2}%
+\contentsline {section}{\numberline {7.3}دورهٔ جنگ (۱۳۶۰--۱۳۶۸)}{49}{section.7.3}%
+\contentsline {section}{\numberline {7.4}دورهٔ سازندگی (۱۳۶۸--۱۳۷۶)}{49}{section.7.4}%
+\contentsline {section}{\numberline {7.5}دورهٔ اصلاحات (۱۳۷۶--۱۳۸۴)}{49}{section.7.5}%
+\contentsline {section}{\numberline {7.6}دورهٔ بازگشت محافظه‌کاری (۱۳۸۴--۱۳۹۲)}{49}{section.7.6}%
+\contentsline {section}{\numberline {7.7}دورهٔ میانه‌روی (۱۳۹۲--۱۴۰۰)}{50}{section.7.7}%
+\contentsline {section}{\numberline {7.8}دورهٔ تحکیم/انسداد (۱۴۰۰--اکنون)}{50}{section.7.8}%
+\contentsline {section}{\numberline {7.9}جدول تطبیقی هفت دوره}{50}{section.7.9}%
+\contentsline {part}{سوم\hspace {1em}ارزیابی و چشم‌انداز}{52}{part.3}%
+\contentsline {chapter}{\numberline {8}نتیجه‌گیری و چشم‌انداز}{53}{chapter.8}%
+\contentsline {section}{\numberline {8.1}نمره‌دهی نظام‌مند: کاربست مدل \lr {FTIEQM}}{53}{section.8.1}%
+\contentsline {section}{\numberline {8.2}آیا جمهوری اسلامی ایران حاکمیتی تمامیت‌خواه است؟}{55}{section.8.2}%
+\contentsline {section}{\numberline {8.3}مشارکت: ابزار مصادره یا میدان واقعی کشمکش؟}{56}{section.8.3}%
+\contentsline {section}{\numberline {8.4}جدال سنت و مدرنیته: چارچوب سوم}{57}{section.8.4}%
+\contentsline {section}{\numberline {8.5}چندوجهی بودن نهاد انتخابات در طول زمان: پاسخ نهایی}{57}{section.8.5}%
+\contentsline {section}{\numberline {8.6}چشم‌انداز آینده}{58}{section.8.6}%
+\contentsline {section}{\numberline {8.7}محدودیت‌های این پژوهش}{59}{section.8.7}%
+\contentsline {part}{چهارم\hspace {1em}پیوست‌ها}{60}{part.4}%
+\contentsline {chapter}{\numberline {آ}شاخص‌های بین‌المللی سنجش دموکراسی و انتخابات}{61}{appendix.Alph1}%
+\contentsline {section}{\numberline {آ.1}شاخص دموکراسی گروه اکونومیست (\lr {EIU Democracy Index})}{61}{section.Alph1.1}%
+\contentsline {section}{\numberline {آ.2}خانهٔ آزادی (\lr {Freedom House})}{61}{section.Alph1.2}%
+\contentsline {section}{\numberline {آ.3}پروژهٔ تنوع دموکراسی (\lr {V-Dem})}{62}{section.Alph1.3}%
+\contentsline {section}{\numberline {آ.4}پروژهٔ یکپارچگی انتخاباتی (\lr {Perceptions of Electoral Integrity, PEI})}{62}{section.Alph1.4}%
+\contentsline {section}{\numberline {آ.5}مؤسسهٔ بین‌المللی دموکراسی و کمک انتخاباتی (\lr {International IDEA})}{62}{section.Alph1.5}%
+\contentsline {section}{\numberline {آ.6}جدول جمع‌بندی}{63}{section.Alph1.6}%
+\contentsline {chapter}{\numberline {ب}نظریه‌های رقیب دموکراسی: بسط تفصیلی}{64}{appendix.Alph2}%
+\contentsline {section}{\numberline {ب.1}لیبرالیسم در برابر پوپولیسم: نقد رایکر}{64}{section.Alph2.1}%
+\contentsline {section}{\numberline {ب.2}دموکراسیِ تفویضی: حلقهٔ واسط}{64}{section.Alph2.2}%
+\contentsline {section}{\numberline {ب.3}نظام‌های ترکیبی: از اقتدارگراییِ رقابتی تا منوی دستکاری}{65}{section.Alph2.3}%
+\contentsline {section}{\numberline {ب.4}نظریه‌های اسلامیِ حکمرانی: ولایت فقیه در برابر مردم‌سالاریِ دینی}{65}{section.Alph2.4}%
+\contentsline {chapter}{\numberline {پ}گفتمان عاملیت مؤثر جمعی و شکل‌گیری و تحول جوامع}{67}{appendix.Alph3}%
+\contentsline {section}{\numberline {پ.1}مفهومِ عاملیت: میان جبرگرایی و آرمان‌گراییِ ساده‌انگارانه}{67}{section.Alph3.1}%
+\contentsline {section}{\numberline {پ.2}هفت چارچوبِ مفهومی برای فهمِ عاملیتِ جمعی}{68}{section.Alph3.2}%
+\contentsline {subsection}{\numberline {پ.2.1}۱. جامعهٔ جنبشی در برابرِ جامعهٔ اعتراضی}{68}{subsection.Alph3.2.1}%
+\contentsline {subsection}{\numberline {پ.2.2}۲. جامعهٔ مدنی در برابرِ جامعهٔ توده‌ای}{70}{subsection.Alph3.2.2}%
+\contentsline {subsection}{\numberline {پ.2.3}۳. نگرشِ پروژه‌محور در برابرِ نگرشِ پروسه‌محور به تحول}{70}{subsection.Alph3.2.3}%
+\contentsline {subsection}{\numberline {پ.2.4}۴. جامعهٔ اتمی در برابرِ جامعهٔ مولکولی}{71}{subsection.Alph3.2.4}%
+\contentsline {subsection}{\numberline {پ.2.5}۵. مدرنیتهٔ نخبه‌محور در برابرِ مدرنیتهٔ جامعه‌محور}{71}{subsection.Alph3.2.5}%
+\contentsline {subsection}{\numberline {پ.2.6}۶. نظمِ ارگانیک در برابرِ نظمِ مکانیکی}{72}{subsection.Alph3.2.6}%
+\contentsline {subsection}{\numberline {پ.2.7}۷. حقِ برساختی در برابرِ حقِ طبیعی}{72}{subsection.Alph3.2.7}%
+\contentsline {section}{\numberline {پ.3}عاملیت و انتخابات: پیوندِ صریح}{73}{section.Alph3.3}%
+\contentsline {section}{\numberline {پ.4}جمع‌بندی}{74}{section.Alph3.4}%
+\contentsline {chapter}{\numberline {ت}نقاط عطف نهاد انتخابات در جمهوری اسلامی ایران}{75}{appendix.Alph4}%
+\contentsline {section}{\numberline {ت.1}تثبیت تدریجیِ نظارت استصوابی (اواخر دهه ۱۳۶۰)}{75}{section.Alph4.1}%
+\contentsline {section}{\numberline {ت.2}بازنگری قانون اساسی ۱۳۶۸}{76}{section.Alph4.2}%
+\contentsline {section}{\numberline {ت.3}الزام تأیید همه‌پرسی‌های تقنینی از سوی شورای نگهبان}{76}{section.Alph4.3}%
+\contentsline {section}{\numberline {ت.4}موج‌های رد صلاحیتِ گسترده}{77}{section.Alph4.4}%
+\contentsline {section}{\numberline {ت.5}مرگ رئیس‌جمهور رئیسی و انتخابات اضطراریِ ۱۴۰۳}{77}{section.Alph4.5}%
+\contentsline {chapter}{\numberline {ث}احزاب، جریان‌ها، و فهرست‌های انتخاباتی در جمهوری اسلامی ایران}{79}{appendix.Alph5}%
+\contentsline {section}{\numberline {ث.1}دورهٔ انقلابی و نخستین سرکوب‌ها (۱۳۵۸--۱۳۶۰)}{79}{section.Alph5.1}%
+\contentsline {section}{\numberline {ث.2}شکافِ درونیِ جناحِ حاکم (۱۳۶۰--۱۳۷۶)}{80}{section.Alph5.2}%
+\contentsline {section}{\numberline {ث.3}ظهورِ اصلاح‌طلبی به‌مثابهٔ جریانِ سیاسیِ متمایز (۱۳۷۶--۱۳۸۴)}{81}{section.Alph5.3}%
+\contentsline {section}{\numberline {ث.4}دوقطبیِ اصلاح‌طلب-اصول‌گرا و شکاف‌های درونیِ آن (۱۳۸۴--۱۴۰۰)}{81}{section.Alph5.4}%
+\contentsline {section}{\numberline {ث.5}دورهٔ تحکیم/انسداد: افول رقابتِ جناحی (۱۴۰۰--اکنون)}{82}{section.Alph5.5}%
+\contentsline {section}{\numberline {ث.6}جمع‌بندیِ تطبیقی: تحولِ گرایش‌ها در طولِ زمان}{83}{section.Alph5.6}%
+\contentsline {chapter}{\numberline {ج}کتاب‌شناسی تحلیلی}{84}{appendix.Alph6}%
+\contentsline {section}{\numberline {ج.1}نظریهٔ دموکراسی و انتخابات (آثار کلاسیک)}{84}{section.Alph6.1}%
+\contentsline {section}{\numberline {ج.2}نظام‌های ترکیبی و اقتدارگراییِ انتخاباتی}{85}{section.Alph6.2}%
+\contentsline {section}{\numberline {ج.3}یکپارچگیِ انتخاباتی}{85}{section.Alph6.3}%
+\contentsline {section}{\numberline {ج.4}تاریخ و سیاست ایران معاصر}{86}{section.Alph6.4}%
+\contentsline {section}{\numberline {ج.5}جامعه، جنبش‌های اجتماعی، و اقتصاد سیاسی}{87}{section.Alph6.5}%
+\contentsline {section}{\numberline {ج.6}دموکراسی و مدرنیته در تاریخ فکریِ ایران}{87}{section.Alph6.6}%
+\contentsline {section}{\numberline {ج.7}منابع فارسی تکمیلی}{87}{section.Alph6.7}%
+\contentsline {section}{\numberline {ج.8}منابع حقوقی و اسناد بنیادین}{88}{section.Alph6.8}%
+\contentsline {chapter}{واژه‌نامهٔ تخصصی}{89}{appendix*.5}%
+\contentsline {section}{مفاهیم پایه دربارهٔ نهاد انتخابات}{89}{section*.6}%
+\contentsline {section}{نظریه‌های دموکراسی}{89}{section*.6}%
+\contentsline {section}{نظام‌های ترکیبی و اقتدارگرایی}{90}{section*.6}%
+\contentsline {section}{اصطلاحات نهادی-حقوقیِ جمهوری اسلامی ایران}{91}{section*.6}%
+\contentsline {section}{پدیده‌های اجتماعی-سیاسیِ مرتبط با مشارکت}{91}{section*.6}%
+\contentsline {chapter}{کتاب‌نامهٔ منابع انگلیسی‌زبان}{93}{section*.7}%
+\contentsline {chapter}{کتاب‌نامهٔ منابع فارسی‌زبان}{98}{section*.9}%
+\contentsline {chapter}{نمایه}{99}{section*.11}%

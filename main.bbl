@@ -1,0 +1,2645 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{nyt/global//global/global/global}
+    \entry{abrahamian1993}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=71859df06c2747f54d3d9b161b3ae3bb}{%
+           family={Abrahamian},
+           familyi={A\bibinitperiod},
+           given={Ervand},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Berkeley}%
+      }
+      \list{publisher}{1}{%
+        {University of California Press}%
+      }
+      \strng{namehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{fullhash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{fullhashraw}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{bibnamehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authorbibnamehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authornamehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authorfullhash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authorfullhashraw}{71859df06c2747f54d3d9b161b3ae3bb}
+      \field{extraname}{1}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Khomeinism: Essays on the Islamic Republic}
+      \field{year}{1993}
+    \endentry
+    \entry{abrahamian2008}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=71859df06c2747f54d3d9b161b3ae3bb}{%
+           family={Abrahamian},
+           familyi={A\bibinitperiod},
+           given={Ervand},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{fullhash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{fullhashraw}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{bibnamehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authorbibnamehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authornamehash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authorfullhash}{71859df06c2747f54d3d9b161b3ae3bb}
+      \strng{authorfullhashraw}{71859df06c2747f54d3d9b161b3ae3bb}
+      \field{extraname}{2}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{A History of Modern Iran}
+      \field{year}{2008}
+    \endentry
+    \entry{aldrich1995}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f08c8915a0c3501479d6889a45dd3e1b}{%
+           family={Aldrich},
+           familyi={A\bibinitperiod},
+           given={John\bibnamedelima H.},
+           giveni={J\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Chicago}%
+      }
+      \list{publisher}{1}{%
+        {University of Chicago Press}%
+      }
+      \strng{namehash}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{fullhash}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{fullhashraw}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{bibnamehash}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{authorbibnamehash}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{authornamehash}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{authorfullhash}{f08c8915a0c3501479d6889a45dd3e1b}
+      \strng{authorfullhashraw}{f08c8915a0c3501479d6889a45dd3e1b}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Why Parties? The Origin and Transformation of Political Parties in America}
+      \field{year}{1995}
+    \endentry
+    \entry{ansari2006}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a8f0c59e830adffb54dcb54f6b636aa7}{%
+           family={Ansari},
+           familyi={A\bibinitperiod},
+           given={Ali\bibnamedelima M.},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Royal Institute of International Affairs}%
+      }
+      \strng{namehash}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{fullhash}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{fullhashraw}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{bibnamehash}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{authorbibnamehash}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{authornamehash}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{authorfullhash}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \strng{authorfullhashraw}{a8f0c59e830adffb54dcb54f6b636aa7}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Iran, Islam and Democracy: The Politics of Managing Change}
+      \field{year}{2006}
+    \endentry
+    \entry{appadurai2004}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b328d8554e5a35008458daaf398cd841}{%
+           family={Appadurai},
+           familyi={A\bibinitperiod},
+           given={Arjun},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=c0c42d2dd42a1ecff79ad92b99bcc003}{%
+           family={Rao},
+           familyi={R\bibinitperiod},
+           given={Vijayendra},
+           giveni={V\bibinitperiod}}}%
+        {{hash=a016ba94ef667be1efd29a2ecd84edd2}{%
+           family={Walton},
+           familyi={W\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Stanford}%
+      }
+      \list{publisher}{1}{%
+        {Stanford University Press}%
+      }
+      \strng{namehash}{b328d8554e5a35008458daaf398cd841}
+      \strng{fullhash}{b328d8554e5a35008458daaf398cd841}
+      \strng{fullhashraw}{b328d8554e5a35008458daaf398cd841}
+      \strng{bibnamehash}{b328d8554e5a35008458daaf398cd841}
+      \strng{authorbibnamehash}{b328d8554e5a35008458daaf398cd841}
+      \strng{authornamehash}{b328d8554e5a35008458daaf398cd841}
+      \strng{authorfullhash}{b328d8554e5a35008458daaf398cd841}
+      \strng{authorfullhashraw}{b328d8554e5a35008458daaf398cd841}
+      \strng{editorbibnamehash}{9839b10a315c86242600e696778d2929}
+      \strng{editornamehash}{9839b10a315c86242600e696778d2929}
+      \strng{editorfullhash}{9839b10a315c86242600e696778d2929}
+      \strng{editorfullhashraw}{9839b10a315c86242600e696778d2929}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Culture and Public Action}
+      \field{title}{The Capacity to Aspire: Culture and the Terms of Recognition}
+      \field{year}{2004}
+      \field{pages}{59\bibrangedash 84}
+      \range{pages}{26}
+    \endentry
+    \entry{arendt1951}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f50f57f3bb1808b3fd67c3e65baf025f}{%
+           family={Arendt},
+           familyi={A\bibinitperiod},
+           given={Hannah},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Harcourt, Brace}%
+      }
+      \strng{namehash}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{fullhash}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{fullhashraw}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{bibnamehash}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{authorbibnamehash}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{authornamehash}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{authorfullhash}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \strng{authorfullhashraw}{f50f57f3bb1808b3fd67c3e65baf025f}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Origins of Totalitarianism}
+      \field{year}{1951}
+    \endentry
+    \entry{arjomand2009}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d337cf028e235a82bb2cd4777a8cf217}{%
+           family={Arjomand},
+           familyi={A\bibinitperiod},
+           given={Said\bibnamedelima Amir},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{fullhash}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{fullhashraw}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{bibnamehash}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{authorbibnamehash}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{authornamehash}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{authorfullhash}{d337cf028e235a82bb2cd4777a8cf217}
+      \strng{authorfullhashraw}{d337cf028e235a82bb2cd4777a8cf217}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{After Khomeini: Iran Under His Successors}
+      \field{year}{2009}
+    \endentry
+    \entry{baktiari1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c3275c46996266806390801a2a273624}{%
+           family={Baktiari},
+           familyi={B\bibinitperiod},
+           given={Bahman},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Gainesville}%
+      }
+      \list{publisher}{1}{%
+        {University Press of Florida}%
+      }
+      \strng{namehash}{c3275c46996266806390801a2a273624}
+      \strng{fullhash}{c3275c46996266806390801a2a273624}
+      \strng{fullhashraw}{c3275c46996266806390801a2a273624}
+      \strng{bibnamehash}{c3275c46996266806390801a2a273624}
+      \strng{authorbibnamehash}{c3275c46996266806390801a2a273624}
+      \strng{authornamehash}{c3275c46996266806390801a2a273624}
+      \strng{authorfullhash}{c3275c46996266806390801a2a273624}
+      \strng{authorfullhashraw}{c3275c46996266806390801a2a273624}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Parliamentary Politics in Revolutionary Iran: The Institutionalization of Factional Politics}
+      \field{year}{1996}
+    \endentry
+    \entry{bayat2013}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2bb9ba99b02492a9bbc8bc5648b75f95}{%
+           family={Bayat},
+           familyi={B\bibinitperiod},
+           given={Asef},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Stanford}%
+      }
+      \list{publisher}{1}{%
+        {Stanford University Press}%
+      }
+      \strng{namehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{fullhash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{fullhashraw}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{bibnamehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authorbibnamehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authornamehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authorfullhash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authorfullhashraw}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \field{extraname}{1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Life as Politics: How Ordinary People Change the Middle East}
+      \field{year}{2013}
+    \endentry
+    \entry{bayat2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2bb9ba99b02492a9bbc8bc5648b75f95}{%
+           family={Bayat},
+           familyi={B\bibinitperiod},
+           given={Asef},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Stanford}%
+      }
+      \list{publisher}{1}{%
+        {Stanford University Press}%
+      }
+      \strng{namehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{fullhash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{fullhashraw}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{bibnamehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authorbibnamehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authornamehash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authorfullhash}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \strng{authorfullhashraw}{2bb9ba99b02492a9bbc8bc5648b75f95}
+      \field{extraname}{2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Revolution without Revolutionaries: Making Sense of the Arab Spring}
+      \field{year}{2017}
+    \endentry
+    \entry{bogaards2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=06c351d494c750c66f92f844b0e07e8a}{%
+           family={Bogaards},
+           familyi={B\bibinitperiod},
+           given={Matthijs},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{fullhash}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{fullhashraw}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{bibnamehash}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{authorbibnamehash}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{authornamehash}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{authorfullhash}{06c351d494c750c66f92f844b0e07e8a}
+      \strng{authorfullhashraw}{06c351d494c750c66f92f844b0e07e8a}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Democratization}
+      \field{number}{2}
+      \field{title}{How to Classify Hybrid Regimes? Defective Democracy and Electoral Authoritarianism}
+      \field{volume}{16}
+      \field{year}{2009}
+      \field{pages}{399\bibrangedash 423}
+      \range{pages}{25}
+    \endentry
+    \entry{brennan2016}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0247927c3aa59be6ed1d23895d088540}{%
+           family={Brennan},
+           familyi={B\bibinitperiod},
+           given={Jason},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Princeton}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{0247927c3aa59be6ed1d23895d088540}
+      \strng{fullhash}{0247927c3aa59be6ed1d23895d088540}
+      \strng{fullhashraw}{0247927c3aa59be6ed1d23895d088540}
+      \strng{bibnamehash}{0247927c3aa59be6ed1d23895d088540}
+      \strng{authorbibnamehash}{0247927c3aa59be6ed1d23895d088540}
+      \strng{authornamehash}{0247927c3aa59be6ed1d23895d088540}
+      \strng{authorfullhash}{0247927c3aa59be6ed1d23895d088540}
+      \strng{authorfullhashraw}{0247927c3aa59be6ed1d23895d088540}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Against Democracy}
+      \field{year}{2016}
+    \endentry
+    \entry{brumberg2001}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=2972c636b0a3fc0fc445938f3576aa24}{%
+           family={Brumberg},
+           familyi={B\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Chicago}%
+      }
+      \list{publisher}{1}{%
+        {University of Chicago Press}%
+      }
+      \strng{namehash}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{fullhash}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{fullhashraw}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{bibnamehash}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{authorbibnamehash}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{authornamehash}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{authorfullhash}{2972c636b0a3fc0fc445938f3576aa24}
+      \strng{authorfullhashraw}{2972c636b0a3fc0fc445938f3576aa24}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Reinventing Khomeini: The Struggle for Reform in Iran}
+      \field{year}{2001}
+    \endentry
+    \entry{buchta2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4814dc9dc6ed275c222f86fa08009f72}{%
+           family={Buchta},
+           familyi={B\bibinitperiod},
+           given={Wilfried},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Washington, DC}%
+      }
+      \list{publisher}{1}{%
+        {Washington Institute for Near East Policy}%
+      }
+      \strng{namehash}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{fullhash}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{fullhashraw}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{bibnamehash}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{authorbibnamehash}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{authornamehash}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{authorfullhash}{4814dc9dc6ed275c222f86fa08009f72}
+      \strng{authorfullhashraw}{4814dc9dc6ed275c222f86fa08009f72}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Who Rules Iran? The Structure of Power in the Islamic Republic}
+      \field{year}{2000}
+    \endentry
+    \entry{caplan2007}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b7b96cdbdf4ddbab8d3c56d9e47475b1}{%
+           family={Caplan},
+           familyi={C\bibinitperiod},
+           given={Bryan},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Princeton}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{fullhash}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{fullhashraw}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{bibnamehash}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{authorbibnamehash}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{authornamehash}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{authorfullhash}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \strng{authorfullhashraw}{b7b96cdbdf4ddbab8d3c56d9e47475b1}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Myth of the Rational Voter: Why Democracies Choose Bad Policies}
+      \field{year}{2007}
+    \endentry
+    \entry{condorcet1785}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fa80fc06e0a894422223b122f895936b}{%
+           family={Condorcet},
+           familyi={C\bibinitperiod},
+           given={Marquis},
+           giveni={M\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+      }
+      \strng{namehash}{fa80fc06e0a894422223b122f895936b}
+      \strng{fullhash}{fa80fc06e0a894422223b122f895936b}
+      \strng{fullhashraw}{fa80fc06e0a894422223b122f895936b}
+      \strng{bibnamehash}{fa80fc06e0a894422223b122f895936b}
+      \strng{authorbibnamehash}{fa80fc06e0a894422223b122f895936b}
+      \strng{authornamehash}{fa80fc06e0a894422223b122f895936b}
+      \strng{authorfullhash}{fa80fc06e0a894422223b122f895936b}
+      \strng{authorfullhashraw}{fa80fc06e0a894422223b122f895936b}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Essai sur l'application de l'analyse à la probabilité des décisions rendues à la pluralité des voix}
+      \field{year}{1785}
+    \endentry
+    \entry{converse1964}{incollection}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3525ba1de4aec2f5047534bf6bf74095}{%
+           family={Converse},
+           familyi={C\bibinitperiod},
+           given={Philip\bibnamedelima E.},
+           giveni={P\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=65bebdf2774ea778e3a494ec5208d269}{%
+           family={Apter},
+           familyi={A\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Free Press}%
+      }
+      \strng{namehash}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{fullhash}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{fullhashraw}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{bibnamehash}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{authorbibnamehash}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{authornamehash}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{authorfullhash}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{authorfullhashraw}{3525ba1de4aec2f5047534bf6bf74095}
+      \strng{editorbibnamehash}{65bebdf2774ea778e3a494ec5208d269}
+      \strng{editornamehash}{65bebdf2774ea778e3a494ec5208d269}
+      \strng{editorfullhash}{65bebdf2774ea778e3a494ec5208d269}
+      \strng{editorfullhashraw}{65bebdf2774ea778e3a494ec5208d269}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Ideology and Discontent}
+      \field{title}{The Nature of Belief Systems in Mass Publics}
+      \field{year}{1964}
+    \endentry
+    \entry{dahl1971}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fc0b963c4e09183dc27abdd528b9abfc}{%
+           family={Dahl},
+           familyi={D\bibinitperiod},
+           given={Robert\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Haven}%
+      }
+      \list{publisher}{1}{%
+        {Yale University Press}%
+      }
+      \strng{namehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{fullhash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{fullhashraw}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{bibnamehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authorbibnamehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authornamehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authorfullhash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authorfullhashraw}{fc0b963c4e09183dc27abdd528b9abfc}
+      \field{extraname}{1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Polyarchy: Participation and Opposition}
+      \field{year}{1971}
+    \endentry
+    \entry{dahl1989}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fc0b963c4e09183dc27abdd528b9abfc}{%
+           family={Dahl},
+           familyi={D\bibinitperiod},
+           given={Robert\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Haven}%
+      }
+      \list{publisher}{1}{%
+        {Yale University Press}%
+      }
+      \strng{namehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{fullhash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{fullhashraw}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{bibnamehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authorbibnamehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authornamehash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authorfullhash}{fc0b963c4e09183dc27abdd528b9abfc}
+      \strng{authorfullhashraw}{fc0b963c4e09183dc27abdd528b9abfc}
+      \field{extraname}{2}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy and Its Critics}
+      \field{year}{1989}
+    \endentry
+    \entry{diamond2002}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=1a5d754be8f59146664143a7a2ff23b4}{%
+           family={Diamond},
+           familyi={D\bibinitperiod},
+           given={Larry},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{fullhash}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{fullhashraw}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{bibnamehash}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{authorbibnamehash}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{authornamehash}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{authorfullhash}{1a5d754be8f59146664143a7a2ff23b4}
+      \strng{authorfullhashraw}{1a5d754be8f59146664143a7a2ff23b4}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Democracy}
+      \field{number}{2}
+      \field{title}{Thinking About Hybrid Regimes}
+      \field{volume}{13}
+      \field{year}{2002}
+      \field{pages}{21\bibrangedash 35}
+      \range{pages}{15}
+    \endentry
+    \entry{downs1957}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=edbc744b7095af3d7da169d97b58101d}{%
+           family={Downs},
+           familyi={D\bibinitperiod},
+           given={Anthony},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Harper \& Row}%
+      }
+      \strng{namehash}{edbc744b7095af3d7da169d97b58101d}
+      \strng{fullhash}{edbc744b7095af3d7da169d97b58101d}
+      \strng{fullhashraw}{edbc744b7095af3d7da169d97b58101d}
+      \strng{bibnamehash}{edbc744b7095af3d7da169d97b58101d}
+      \strng{authorbibnamehash}{edbc744b7095af3d7da169d97b58101d}
+      \strng{authornamehash}{edbc744b7095af3d7da169d97b58101d}
+      \strng{authorfullhash}{edbc744b7095af3d7da169d97b58101d}
+      \strng{authorfullhashraw}{edbc744b7095af3d7da169d97b58101d}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{An Economic Theory of Democracy}
+      \field{year}{1957}
+    \endentry
+    \entry{durkheim1893}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=132c404883320a7b65da54d2ee256814}{%
+           family={Durkheim},
+           familyi={D\bibinitperiod},
+           given={Émile},
+           giveni={É\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Free Press}%
+      }
+      \strng{namehash}{132c404883320a7b65da54d2ee256814}
+      \strng{fullhash}{132c404883320a7b65da54d2ee256814}
+      \strng{fullhashraw}{132c404883320a7b65da54d2ee256814}
+      \strng{bibnamehash}{132c404883320a7b65da54d2ee256814}
+      \strng{authorbibnamehash}{132c404883320a7b65da54d2ee256814}
+      \strng{authornamehash}{132c404883320a7b65da54d2ee256814}
+      \strng{authorfullhash}{132c404883320a7b65da54d2ee256814}
+      \strng{authorfullhashraw}{132c404883320a7b65da54d2ee256814}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{ترجمهٔ انگلیسیِ ۱۹۹۷}
+      \field{title}{The Division of Labour in Society}
+      \field{year}{1893}
+    \endentry
+    \entry{duverger1954}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=33f4b2a994791af527c333dd73b3fe2f}{%
+           family={Duverger},
+           familyi={D\bibinitperiod},
+           given={Maurice},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Methuen}%
+      }
+      \strng{namehash}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{fullhash}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{fullhashraw}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{bibnamehash}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{authorbibnamehash}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{authornamehash}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{authorfullhash}{33f4b2a994791af527c333dd73b3fe2f}
+      \strng{authorfullhashraw}{33f4b2a994791af527c333dd73b3fe2f}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Political Parties: Their Organization and Activity in the Modern State}
+      \field{year}{1954}
+    \endentry
+    \entry{eiu2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=72bba3b917a443234faadecc3235760f}{%
+           family={{Economist Intelligence Unit}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {The Economist Intelligence Unit}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \strng{namehash}{72bba3b917a443234faadecc3235760f}
+      \strng{fullhash}{72bba3b917a443234faadecc3235760f}
+      \strng{fullhashraw}{72bba3b917a443234faadecc3235760f}
+      \strng{bibnamehash}{72bba3b917a443234faadecc3235760f}
+      \strng{authorbibnamehash}{72bba3b917a443234faadecc3235760f}
+      \strng{authornamehash}{72bba3b917a443234faadecc3235760f}
+      \strng{authorfullhash}{72bba3b917a443234faadecc3235760f}
+      \strng{authorfullhashraw}{72bba3b917a443234faadecc3235760f}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy Index 2024: The Era of Democratic Discontent}
+      \field{year}{2024}
+    \endentry
+    \entry{estlund2008}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=62f98982017d1efae0c7d1850227bb65}{%
+           family={Estlund},
+           familyi={E\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Princeton}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{62f98982017d1efae0c7d1850227bb65}
+      \strng{fullhash}{62f98982017d1efae0c7d1850227bb65}
+      \strng{fullhashraw}{62f98982017d1efae0c7d1850227bb65}
+      \strng{bibnamehash}{62f98982017d1efae0c7d1850227bb65}
+      \strng{authorbibnamehash}{62f98982017d1efae0c7d1850227bb65}
+      \strng{authornamehash}{62f98982017d1efae0c7d1850227bb65}
+      \strng{authorfullhash}{62f98982017d1efae0c7d1850227bb65}
+      \strng{authorfullhashraw}{62f98982017d1efae0c7d1850227bb65}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democratic Authority: A Philosophical Framework}
+      \field{year}{2008}
+    \endentry
+    \entry{freedomhouse2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ab3109ee63ab462726af4164b8dda3e7}{%
+           family={{Freedom House}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Freedom House}%
+      }
+      \list{location}{1}{%
+        {Washington, DC}%
+      }
+      \strng{namehash}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{fullhash}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{fullhashraw}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{bibnamehash}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{authorbibnamehash}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{authornamehash}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{authorfullhash}{ab3109ee63ab462726af4164b8dda3e7}
+      \strng{authorfullhashraw}{ab3109ee63ab462726af4164b8dda3e7}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Freedom in the World 2024: Iran Country Report}
+      \field{year}{2024}
+    \endentry
+    \entry{gheissari2006}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9ea552be13b19b89af5ab31bcb2d7933}{%
+           family={Gheissari},
+           familyi={G\bibinitperiod},
+           given={Ali},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5c543dd3c0a67fc7ac01a85e069e447b}{%
+           family={Nasr},
+           familyi={N\bibinitperiod},
+           given={Vali},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{fullhash}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{fullhashraw}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{bibnamehash}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{authorbibnamehash}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{authornamehash}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{authorfullhash}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \strng{authorfullhashraw}{6c25aa1fe8d472648a5cc746b7a63ec7}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy in Iran: History and the Quest for Liberty}
+      \field{year}{2006}
+    \endentry
+    \entry{giddens1984}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=db288cbcfcd09a90f94155cbe2edbe09}{%
+           family={Giddens},
+           familyi={G\bibinitperiod},
+           given={Anthony},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Berkeley}%
+      }
+      \list{publisher}{1}{%
+        {University of California Press}%
+      }
+      \strng{namehash}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{fullhash}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{fullhashraw}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{bibnamehash}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{authorbibnamehash}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{authornamehash}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{authorfullhash}{db288cbcfcd09a90f94155cbe2edbe09}
+      \strng{authorfullhashraw}{db288cbcfcd09a90f94155cbe2edbe09}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Constitution of Society: Outline of the Theory of Structuration}
+      \field{year}{1984}
+    \endentry
+    \entry{golkar2015}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=5a1c85f582616a996550d16a7089ffb0}{%
+           family={Golkar},
+           familyi={G\bibinitperiod},
+           given={Saeid},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Columbia University Press}%
+      }
+      \strng{namehash}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{fullhash}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{fullhashraw}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{bibnamehash}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{authorbibnamehash}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{authornamehash}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{authorfullhash}{5a1c85f582616a996550d16a7089ffb0}
+      \strng{authorfullhashraw}{5a1c85f582616a996550d16a7089ffb0}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Captive Society: The Basij Militia and Social Control in Iran}
+      \field{year}{2015}
+    \endentry
+    \entry{granovetter1973}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=19600a6bee0d3a431e37dcbe16b17f50}{%
+           family={Granovetter},
+           familyi={G\bibinitperiod},
+           given={Mark\bibnamedelima S.},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{fullhash}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{fullhashraw}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{bibnamehash}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{authorbibnamehash}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{authornamehash}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{authorfullhash}{19600a6bee0d3a431e37dcbe16b17f50}
+      \strng{authorfullhashraw}{19600a6bee0d3a431e37dcbe16b17f50}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Journal of Sociology}
+      \field{number}{6}
+      \field{title}{The Strength of Weak Ties}
+      \field{volume}{78}
+      \field{year}{1973}
+      \field{pages}{1360\bibrangedash 1380}
+      \range{pages}{21}
+    \endentry
+    \entry{habermas1996}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=943e85133c1745da2030bbddf9a8b1f6}{%
+           family={Habermas},
+           familyi={H\bibinitperiod},
+           given={Jürgen},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {MIT Press}%
+      }
+      \strng{namehash}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{fullhash}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{fullhashraw}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{bibnamehash}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{authorbibnamehash}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{authornamehash}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{authorfullhash}{943e85133c1745da2030bbddf9a8b1f6}
+      \strng{authorfullhashraw}{943e85133c1745da2030bbddf9a8b1f6}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Between Facts and Norms: Contributions to a Discourse Theory of Law and Democracy}
+      \field{year}{1996}
+    \endentry
+    \entry{harris2017}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=50fe6099b3f0e332f011b08c5efa7018}{%
+           family={Harris},
+           familyi={H\bibinitperiod},
+           given={Kevan},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oakland}%
+      }
+      \list{publisher}{1}{%
+        {University of California Press}%
+      }
+      \strng{namehash}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{fullhash}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{fullhashraw}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{bibnamehash}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{authorbibnamehash}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{authornamehash}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{authorfullhash}{50fe6099b3f0e332f011b08c5efa7018}
+      \strng{authorfullhashraw}{50fe6099b3f0e332f011b08c5efa7018}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{A Social Revolution: Politics and the Welfare State in Iran}
+      \field{year}{2017}
+    \endentry
+    \entry{hashemi2021}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=99f5aeebe432d295e13731da936ece81}{%
+           family={Hashemi},
+           familyi={H\bibinitperiod},
+           given={Nader},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a55fad27c8f74de6addeb56bf10583ed}{%
+           family={Postel},
+           familyi={P\bibinitperiod},
+           given={Danny},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Brooklyn}%
+      }
+      \list{publisher}{1}{%
+        {Melville House}%
+      }
+      \strng{namehash}{6137a97df186fef62ae993947ea9f478}
+      \strng{fullhash}{6137a97df186fef62ae993947ea9f478}
+      \strng{fullhashraw}{6137a97df186fef62ae993947ea9f478}
+      \strng{bibnamehash}{6137a97df186fef62ae993947ea9f478}
+      \strng{authorbibnamehash}{6137a97df186fef62ae993947ea9f478}
+      \strng{authornamehash}{6137a97df186fef62ae993947ea9f478}
+      \strng{authorfullhash}{6137a97df186fef62ae993947ea9f478}
+      \strng{authorfullhashraw}{6137a97df186fef62ae993947ea9f478}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The People Reloaded: The Green Movement and the Struggle for Iran's Future}
+      \field{year}{2010}
+    \endentry
+    \entry{held2006}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4687a6291e0e8f42818e47c8a6f11aa0}{%
+           family={Held},
+           familyi={H\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Stanford}%
+      }
+      \list{publisher}{1}{%
+        {Stanford University Press}%
+      }
+      \strng{namehash}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{fullhash}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{fullhashraw}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{bibnamehash}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{authorbibnamehash}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{authornamehash}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{authorfullhash}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \strng{authorfullhashraw}{4687a6291e0e8f42818e47c8a6f11aa0}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{title}{Models of Democracy}
+      \field{year}{2006}
+    \endentry
+    \entry{idea2023}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=be00c44779b2305fe58ad0a97d746975}{%
+           family={{International IDEA}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {International Institute for Democracy}%
+        {Electoral Assistance}%
+      }
+      \list{location}{1}{%
+        {Stockholm}%
+      }
+      \strng{namehash}{be00c44779b2305fe58ad0a97d746975}
+      \strng{fullhash}{be00c44779b2305fe58ad0a97d746975}
+      \strng{fullhashraw}{be00c44779b2305fe58ad0a97d746975}
+      \strng{bibnamehash}{be00c44779b2305fe58ad0a97d746975}
+      \strng{authorbibnamehash}{be00c44779b2305fe58ad0a97d746975}
+      \strng{authornamehash}{be00c44779b2305fe58ad0a97d746975}
+      \strng{authorfullhash}{be00c44779b2305fe58ad0a97d746975}
+      \strng{authorfullhashraw}{be00c44779b2305fe58ad0a97d746975}
+      \field{sortinit}{I}
+      \field{sortinithash}{8d291c51ee89b6cd86bf5379f0b151d8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Global State of Democracy 2023}
+      \field{year}{2023}
+    \endentry
+    \entry{kahneman2011}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d0dcea81f8587e7d56bb5dbe34a39d6c}{%
+           family={Kahneman},
+           familyi={K\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{2}{%
+        {Farrar, Straus}%
+        {Giroux}%
+      }
+      \strng{namehash}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{fullhash}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{fullhashraw}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{bibnamehash}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{authorbibnamehash}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{authornamehash}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{authorfullhash}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \strng{authorfullhashraw}{d0dcea81f8587e7d56bb5dbe34a39d6c}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Thinking, Fast and Slow}
+      \field{year}{2011}
+    \endentry
+    \entry{katz1995}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e0e080a6dfd59657ca60c7a029ff0922}{%
+           family={Katz},
+           familyi={K\bibinitperiod},
+           given={Richard\bibnamedelima S.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=21f3ac5cbb1e724aec4b69ddcdd9331c}{%
+           family={Mair},
+           familyi={M\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{fullhash}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{fullhashraw}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{bibnamehash}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{authorbibnamehash}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{authornamehash}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{authorfullhash}{1bb4063e2ede1a7b1aeed66621616765}
+      \strng{authorfullhashraw}{1bb4063e2ede1a7b1aeed66621616765}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Party Politics}
+      \field{number}{1}
+      \field{title}{Changing Models of Party Organization and Party Democracy: The Emergence of the Cartel Party}
+      \field{volume}{1}
+      \field{year}{1995}
+      \field{pages}{5\bibrangedash 28}
+      \range{pages}{24}
+    \endentry
+    \entry{keddie2006}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0e453ab06a1fc9bbc89c742105ec1daa}{%
+           family={Keddie},
+           familyi={K\bibinitperiod},
+           given={Nikki\bibnamedelima R.},
+           giveni={N\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Haven}%
+      }
+      \list{publisher}{1}{%
+        {Yale University Press}%
+      }
+      \strng{namehash}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{fullhash}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{fullhashraw}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{bibnamehash}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{authorbibnamehash}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{authornamehash}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{authorfullhash}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \strng{authorfullhashraw}{0e453ab06a1fc9bbc89c742105ec1daa}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Modern Iran: Roots and Results of Revolution}
+      \field{year}{2006}
+    \endentry
+    \entry{kurzman2004}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=921b0f58c5abeb64f334397dd6140082}{%
+           family={Kurzman},
+           familyi={K\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge, MA}%
+      }
+      \list{publisher}{1}{%
+        {Harvard University Press}%
+      }
+      \strng{namehash}{921b0f58c5abeb64f334397dd6140082}
+      \strng{fullhash}{921b0f58c5abeb64f334397dd6140082}
+      \strng{fullhashraw}{921b0f58c5abeb64f334397dd6140082}
+      \strng{bibnamehash}{921b0f58c5abeb64f334397dd6140082}
+      \strng{authorbibnamehash}{921b0f58c5abeb64f334397dd6140082}
+      \strng{authornamehash}{921b0f58c5abeb64f334397dd6140082}
+      \strng{authorfullhash}{921b0f58c5abeb64f334397dd6140082}
+      \strng{authorfullhashraw}{921b0f58c5abeb64f334397dd6140082}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Unthinkable Revolution in Iran}
+      \field{year}{2004}
+    \endentry
+    \entry{levitsky2010}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5a385c7fc53d40f894bd4af8fd60a689}{%
+           family={Levitsky},
+           familyi={L\bibinitperiod},
+           given={Steven},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81044f299cfdb8d6e35b39c8df72e7f4}{%
+           family={Way},
+           familyi={W\bibinitperiod},
+           given={Lucan\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{fullhash}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{fullhashraw}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{bibnamehash}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{authorbibnamehash}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{authornamehash}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{authorfullhash}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \strng{authorfullhashraw}{4c9e9bcb5a33b8cf02ae850987702dcb}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Competitive Authoritarianism: Hybrid Regimes After the Cold War}
+      \field{year}{2010}
+    \endentry
+    \entry{linz2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=385625aac5ad9cf56eeeaa1f575c9b18}{%
+           family={Linz},
+           familyi={L\bibinitperiod},
+           given={Juan\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Boulder, CO}%
+      }
+      \list{publisher}{1}{%
+        {Lynne Rienner Publishers}%
+      }
+      \strng{namehash}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{fullhash}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{fullhashraw}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{bibnamehash}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{authorbibnamehash}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{authornamehash}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{authorfullhash}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \strng{authorfullhashraw}{385625aac5ad9cf56eeeaa1f575c9b18}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Totalitarian and Authoritarian Regimes}
+      \field{year}{2000}
+    \endentry
+    \entry{manin1997}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=53330ddde0011db6cb8733d604c66e38}{%
+           family={Manin},
+           familyi={M\bibinitperiod},
+           given={Bernard},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{53330ddde0011db6cb8733d604c66e38}
+      \strng{fullhash}{53330ddde0011db6cb8733d604c66e38}
+      \strng{fullhashraw}{53330ddde0011db6cb8733d604c66e38}
+      \strng{bibnamehash}{53330ddde0011db6cb8733d604c66e38}
+      \strng{authorbibnamehash}{53330ddde0011db6cb8733d604c66e38}
+      \strng{authornamehash}{53330ddde0011db6cb8733d604c66e38}
+      \strng{authorfullhash}{53330ddde0011db6cb8733d604c66e38}
+      \strng{authorfullhashraw}{53330ddde0011db6cb8733d604c66e38}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Principles of Representative Government}
+      \field{year}{1997}
+    \endentry
+    \entry{milani2011}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c7b7b7ff72f14f5ad805fee7e4516d30}{%
+           family={Milani},
+           familyi={M\bibinitperiod},
+           given={Abbas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Palgrave Macmillan}%
+      }
+      \strng{namehash}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{fullhash}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{fullhashraw}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{bibnamehash}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{authorbibnamehash}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{authornamehash}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{authorfullhash}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \strng{authorfullhashraw}{c7b7b7ff72f14f5ad805fee7e4516d30}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Shah}
+      \field{year}{2011}
+    \endentry
+    \entry{mirsepassi2010}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=0f5fcc22c11c6df5e240c0e4921939d5}{%
+           family={Mirsepassi},
+           familyi={M\bibinitperiod},
+           given={Ali},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {New York University Press}%
+      }
+      \strng{namehash}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{fullhash}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{fullhashraw}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{bibnamehash}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{authorbibnamehash}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{authornamehash}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{authorfullhash}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \strng{authorfullhashraw}{0f5fcc22c11c6df5e240c0e4921939d5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy in Modern Iran: Islam, Culture, and Political Change}
+      \field{year}{2010}
+    \endentry
+    \entry{mouffe2005}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4f36bd6eb87823e951d3a1406c7ad9a0}{%
+           family={Mouffe},
+           familyi={M\bibinitperiod},
+           given={Chantal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{fullhash}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{fullhashraw}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{bibnamehash}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{authorbibnamehash}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{authornamehash}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{authorfullhash}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \strng{authorfullhashraw}{4f36bd6eb87823e951d3a1406c7ad9a0}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{On the Political}
+      \field{year}{2005}
+    \endentry
+    \entry{norris2014}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b1a8a4bd12899795b9c0e41c4a33624d}{%
+           family={Norris},
+           familyi={N\bibinitperiod},
+           given={Pippa},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{fullhash}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{fullhashraw}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{bibnamehash}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{authorbibnamehash}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{authornamehash}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{authorfullhash}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \strng{authorfullhashraw}{b1a8a4bd12899795b9c0e41c4a33624d}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Why Electoral Integrity Matters}
+      \field{year}{2014}
+    \endentry
+    \entry{norris2015}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=b1a8a4bd12899795b9c0e41c4a33624d}{%
+           family={Norris},
+           familyi={N\bibinitperiod},
+           given={Pippa},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4a72e04512ccb4939b392214bceca13f}{%
+           family={Frank},
+           familyi={F\bibinitperiod},
+           given={Richard\bibnamedelima W.},
+           giveni={R\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=817ecb33dbd0ce52d00419c533b5d6c0}{%
+           family={Martínez\bibnamedelimb i\bibnamedelima Coma},
+           familyi={M\bibinitperiod\bibinitdelim i\bibinitperiod\bibinitdelim C\bibinitperiod},
+           given={Ferran},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{fullhash}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{fullhashraw}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{bibnamehash}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{authorbibnamehash}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{authornamehash}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{authorfullhash}{66242d1f8c334b9ea62ef006e76e40df}
+      \strng{authorfullhashraw}{66242d1f8c334b9ea62ef006e76e40df}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Contentious Elections: From Ballots to Barricades}
+      \field{year}{2015}
+    \endentry
+    \entry{odonnell1994}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9fede70287a7216e6fe80ad4b713489a}{%
+           family={O'Donnell},
+           familyi={O\bibinitperiod},
+           given={Guillermo},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{fullhash}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{fullhashraw}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{bibnamehash}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{authorbibnamehash}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{authornamehash}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{authorfullhash}{9fede70287a7216e6fe80ad4b713489a}
+      \strng{authorfullhashraw}{9fede70287a7216e6fe80ad4b713489a}
+      \field{sortinit}{O}
+      \field{sortinithash}{2cd7140a07aea5341f9e2771efe90aae}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Democracy}
+      \field{number}{1}
+      \field{title}{Delegative Democracy}
+      \field{volume}{5}
+      \field{year}{1994}
+      \field{pages}{55\bibrangedash 69}
+      \range{pages}{15}
+    \endentry
+    \entry{pateman1970}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cacd562d21339e1124233532178b4e6a}{%
+           family={Pateman},
+           familyi={P\bibinitperiod},
+           given={Carole},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{cacd562d21339e1124233532178b4e6a}
+      \strng{fullhash}{cacd562d21339e1124233532178b4e6a}
+      \strng{fullhashraw}{cacd562d21339e1124233532178b4e6a}
+      \strng{bibnamehash}{cacd562d21339e1124233532178b4e6a}
+      \strng{authorbibnamehash}{cacd562d21339e1124233532178b4e6a}
+      \strng{authornamehash}{cacd562d21339e1124233532178b4e6a}
+      \strng{authorfullhash}{cacd562d21339e1124233532178b4e6a}
+      \strng{authorfullhashraw}{cacd562d21339e1124233532178b4e6a}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Participation and Democratic Theory}
+      \field{year}{1970}
+    \endentry
+    \entry{piven1977}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=18475ad52842ff8474e7a26643b44804}{%
+           family={Piven},
+           familyi={P\bibinitperiod},
+           given={Frances\bibnamedelima Fox},
+           giveni={F\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ec094b05cc6a5eb62a50c79c822520f1}{%
+           family={Cloward},
+           familyi={C\bibinitperiod},
+           given={Richard\bibnamedelima A.},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Pantheon Books}%
+      }
+      \strng{namehash}{29599a0382b685c5249a7589927c9acd}
+      \strng{fullhash}{29599a0382b685c5249a7589927c9acd}
+      \strng{fullhashraw}{29599a0382b685c5249a7589927c9acd}
+      \strng{bibnamehash}{29599a0382b685c5249a7589927c9acd}
+      \strng{authorbibnamehash}{29599a0382b685c5249a7589927c9acd}
+      \strng{authornamehash}{29599a0382b685c5249a7589927c9acd}
+      \strng{authorfullhash}{29599a0382b685c5249a7589927c9acd}
+      \strng{authorfullhashraw}{29599a0382b685c5249a7589927c9acd}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Poor People's Movements: Why They Succeed, How They Fail}
+      \field{year}{1977}
+    \endentry
+    \entry{przeworski1999}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=237ce3973c734b4bc7f49bb4a367df9d}{%
+           family={Przeworski},
+           familyi={P\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a276a6dee5fbe40fc844bfc1358197d5}{%
+           family={Stokes},
+           familyi={S\bibinitperiod},
+           given={Susan\bibnamedelima C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=53330ddde0011db6cb8733d604c66e38}{%
+           family={Manin},
+           familyi={M\bibinitperiod},
+           given={Bernard},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{fullhash}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{fullhashraw}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{bibnamehash}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{authorbibnamehash}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{authornamehash}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{authorfullhash}{914faaada75d3de6116a1f34db7d4dea}
+      \strng{authorfullhashraw}{914faaada75d3de6116a1f34db7d4dea}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy, Accountability, and Representation}
+      \field{year}{1999}
+    \endentry
+    \entry{putnam1993}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=58d11ede2c9722f382a142cb97f56745}{%
+           family={Putnam},
+           familyi={P\bibinitperiod},
+           given={Robert\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Princeton}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{fullhash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{fullhashraw}{58d11ede2c9722f382a142cb97f56745}
+      \strng{bibnamehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authorbibnamehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authornamehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authorfullhash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authorfullhashraw}{58d11ede2c9722f382a142cb97f56745}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Making Democracy Work: Civic Traditions in Modern Italy}
+      \field{year}{1993}
+    \endentry
+    \entry{putnam2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=58d11ede2c9722f382a142cb97f56745}{%
+           family={Putnam},
+           familyi={P\bibinitperiod},
+           given={Robert\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Simon \& Schuster}%
+      }
+      \strng{namehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{fullhash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{fullhashraw}{58d11ede2c9722f382a142cb97f56745}
+      \strng{bibnamehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authorbibnamehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authornamehash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authorfullhash}{58d11ede2c9722f382a142cb97f56745}
+      \strng{authorfullhashraw}{58d11ede2c9722f382a142cb97f56745}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Bowling Alone: The Collapse and Revival of American Community}
+      \field{year}{2000}
+    \endentry
+    \entry{riker1982}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4fe9483688572d63994fc732ade3de7c}{%
+           family={Riker},
+           familyi={R\bibinitperiod},
+           given={William\bibnamedelima H.},
+           giveni={W\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {San Francisco}%
+      }
+      \list{publisher}{1}{%
+        {W.H. Freeman}%
+      }
+      \strng{namehash}{4fe9483688572d63994fc732ade3de7c}
+      \strng{fullhash}{4fe9483688572d63994fc732ade3de7c}
+      \strng{fullhashraw}{4fe9483688572d63994fc732ade3de7c}
+      \strng{bibnamehash}{4fe9483688572d63994fc732ade3de7c}
+      \strng{authorbibnamehash}{4fe9483688572d63994fc732ade3de7c}
+      \strng{authornamehash}{4fe9483688572d63994fc732ade3de7c}
+      \strng{authorfullhash}{4fe9483688572d63994fc732ade3de7c}
+      \strng{authorfullhashraw}{4fe9483688572d63994fc732ade3de7c}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Liberalism Against Populism: A Confrontation Between the Theory of Democracy and the Theory of Social Choice}
+      \field{year}{1982}
+    \endentry
+    \entry{sartori1976}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7880f88d0d47969b66c0c4bc8b8d1029}{%
+           family={Sartori},
+           familyi={S\bibinitperiod},
+           given={Giovanni},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{fullhash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{fullhashraw}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{bibnamehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authorbibnamehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authornamehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authorfullhash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authorfullhashraw}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Parties and Party Systems: A Framework for Analysis}
+      \field{year}{1976}
+    \endentry
+    \entry{sartori1987}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7880f88d0d47969b66c0c4bc8b8d1029}{%
+           family={Sartori},
+           familyi={S\bibinitperiod},
+           given={Giovanni},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Chatham, NJ}%
+      }
+      \list{publisher}{1}{%
+        {Chatham House Publishers}%
+      }
+      \strng{namehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{fullhash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{fullhashraw}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{bibnamehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authorbibnamehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authornamehash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authorfullhash}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \strng{authorfullhashraw}{7880f88d0d47969b66c0c4bc8b8d1029}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Theory of Democracy Revisited}
+      \field{year}{1987}
+    \endentry
+    \entry{schattschneider1942}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=18badd5cd6999ab9f61ed3842e17005b}{%
+           family={Schattschneider},
+           familyi={S\bibinitperiod},
+           given={E.\bibnamedelimi E.},
+           giveni={E\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Rinehart}%
+      }
+      \strng{namehash}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{fullhash}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{fullhashraw}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{bibnamehash}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{authorbibnamehash}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{authornamehash}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{authorfullhash}{18badd5cd6999ab9f61ed3842e17005b}
+      \strng{authorfullhashraw}{18badd5cd6999ab9f61ed3842e17005b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Party Government}
+      \field{year}{1942}
+    \endentry
+    \entry{schedler2002menu}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3171e6483936d68515bb5a532c15963e}{%
+           family={Schedler},
+           familyi={S\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{fullhash}{3171e6483936d68515bb5a532c15963e}
+      \strng{fullhashraw}{3171e6483936d68515bb5a532c15963e}
+      \strng{bibnamehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authorbibnamehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authornamehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authorfullhash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authorfullhashraw}{3171e6483936d68515bb5a532c15963e}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Democracy}
+      \field{number}{2}
+      \field{title}{The Menu of Manipulation}
+      \field{volume}{13}
+      \field{year}{2002}
+      \field{pages}{36\bibrangedash 50}
+      \range{pages}{15}
+    \endentry
+    \entry{schedler2006}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3171e6483936d68515bb5a532c15963e}{%
+           family={Schedler},
+           familyi={S\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Oxford}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{fullhash}{3171e6483936d68515bb5a532c15963e}
+      \strng{fullhashraw}{3171e6483936d68515bb5a532c15963e}
+      \strng{bibnamehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authorbibnamehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authornamehash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authorfullhash}{3171e6483936d68515bb5a532c15963e}
+      \strng{authorfullhashraw}{3171e6483936d68515bb5a532c15963e}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Politics of Uncertainty: Sustaining and Subverting Electoral Authoritarianism}
+      \field{year}{2013}
+    \endentry
+    \entry{schirazi1997}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=9f438882cc99bfb729305a0cc4f9a340}{%
+           family={Schirazi},
+           familyi={S\bibinitperiod},
+           given={Asghar},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{1}{%
+        {I.B. Tauris}%
+      }
+      \strng{namehash}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{fullhash}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{fullhashraw}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{bibnamehash}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{authorbibnamehash}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{authornamehash}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{authorfullhash}{9f438882cc99bfb729305a0cc4f9a340}
+      \strng{authorfullhashraw}{9f438882cc99bfb729305a0cc4f9a340}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Constitution of Iran: Politics and the State in the Islamic Republic}
+      \field{year}{1997}
+    \endentry
+    \entry{schumpeter1942}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=07134412456e02b5464990fcb9bda353}{%
+           family={Schumpeter},
+           familyi={S\bibinitperiod},
+           given={Joseph\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Harper \& Brothers}%
+      }
+      \strng{namehash}{07134412456e02b5464990fcb9bda353}
+      \strng{fullhash}{07134412456e02b5464990fcb9bda353}
+      \strng{fullhashraw}{07134412456e02b5464990fcb9bda353}
+      \strng{bibnamehash}{07134412456e02b5464990fcb9bda353}
+      \strng{authorbibnamehash}{07134412456e02b5464990fcb9bda353}
+      \strng{authornamehash}{07134412456e02b5464990fcb9bda353}
+      \strng{authorfullhash}{07134412456e02b5464990fcb9bda353}
+      \strng{authorfullhashraw}{07134412456e02b5464990fcb9bda353}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Capitalism, Socialism and Democracy}
+      \field{year}{1942}
+    \endentry
+    \entry{scott1985}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=29338f2b8892d678ed0d73c644afae4f}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={James\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Haven}%
+      }
+      \list{publisher}{1}{%
+        {Yale University Press}%
+      }
+      \strng{namehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{fullhash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{fullhashraw}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{bibnamehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authorbibnamehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authornamehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authorfullhash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authorfullhashraw}{29338f2b8892d678ed0d73c644afae4f}
+      \field{extraname}{1}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Weapons of the Weak: Everyday Forms of Peasant Resistance}
+      \field{year}{1985}
+    \endentry
+    \entry{scott1990}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=29338f2b8892d678ed0d73c644afae4f}{%
+           family={Scott},
+           familyi={S\bibinitperiod},
+           given={James\bibnamedelima C.},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New Haven}%
+      }
+      \list{publisher}{1}{%
+        {Yale University Press}%
+      }
+      \strng{namehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{fullhash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{fullhashraw}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{bibnamehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authorbibnamehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authornamehash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authorfullhash}{29338f2b8892d678ed0d73c644afae4f}
+      \strng{authorfullhashraw}{29338f2b8892d678ed0d73c644afae4f}
+      \field{extraname}{2}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Domination and the Arts of Resistance: Hidden Transcripts}
+      \field{year}{1990}
+    \endentry
+    \entry{simon1955}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=09c462602325128c408aa39c70c6ae62}{%
+           family={Simon},
+           familyi={S\bibinitperiod},
+           given={Herbert\bibnamedelima A.},
+           giveni={H\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{09c462602325128c408aa39c70c6ae62}
+      \strng{fullhash}{09c462602325128c408aa39c70c6ae62}
+      \strng{fullhashraw}{09c462602325128c408aa39c70c6ae62}
+      \strng{bibnamehash}{09c462602325128c408aa39c70c6ae62}
+      \strng{authorbibnamehash}{09c462602325128c408aa39c70c6ae62}
+      \strng{authornamehash}{09c462602325128c408aa39c70c6ae62}
+      \strng{authorfullhash}{09c462602325128c408aa39c70c6ae62}
+      \strng{authorfullhashraw}{09c462602325128c408aa39c70c6ae62}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Quarterly Journal of Economics}
+      \field{number}{1}
+      \field{title}{A Behavioral Model of Rational Choice}
+      \field{volume}{69}
+      \field{year}{1955}
+      \field{pages}{99\bibrangedash 118}
+      \range{pages}{20}
+    \endentry
+    \entry{takeyh2009}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e89e27781457ab2db539ef92e83b11c8}{%
+           family={Takeyh},
+           familyi={T\bibinitperiod},
+           given={Ray},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{fullhash}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{fullhashraw}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{bibnamehash}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{authorbibnamehash}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{authornamehash}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{authorfullhash}{e89e27781457ab2db539ef92e83b11c8}
+      \strng{authorfullhashraw}{e89e27781457ab2db539ef92e83b11c8}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Guardians of the Revolution: Iran and the World in the Age of the Ayatollahs}
+      \field{year}{2009}
+    \endentry
+    \entry{tarrow2011}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=6dff374a1ea1ca10913d0fa67e44b8d5}{%
+           family={Tarrow},
+           familyi={T\bibinitperiod},
+           given={Sidney},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{fullhash}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{fullhashraw}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{bibnamehash}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{authorbibnamehash}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{authornamehash}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{authorfullhash}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \strng{authorfullhashraw}{6dff374a1ea1ca10913d0fa67e44b8d5}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{3rd}
+      \field{title}{Power in Movement: Social Movements and Contentious Politics}
+      \field{year}{2011}
+    \endentry
+    \entry{tilly2015}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=763e94a483a60e18a7c484bc3049c6f0}{%
+           family={Tilly},
+           familyi={T\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6dff374a1ea1ca10913d0fa67e44b8d5}{%
+           family={Tarrow},
+           familyi={T\bibinitperiod},
+           given={Sidney},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{fullhash}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{fullhashraw}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{bibnamehash}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{authorbibnamehash}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{authornamehash}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{authorfullhash}{2731cef99fc2f27f670b2ef6c50b303c}
+      \strng{authorfullhashraw}{2731cef99fc2f27f670b2ef6c50b303c}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{2nd}
+      \field{title}{Contentious Politics}
+      \field{year}{2015}
+    \endentry
+    \entry{tocqueville1840}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=855c556c76ab8e43b83f687de402512a}{%
+           family={Tocqueville},
+           familyi={T\bibinitperiod},
+           given={Alexis},
+           giveni={A\bibinitperiod},
+           givenun=0,
+           prefix={de},
+           prefixi={d\bibinitperiod},
+           prefixun=0}}%
+      }
+      \list{location}{1}{%
+        {London}%
+      }
+      \list{publisher}{2}{%
+        {Saunders}%
+        {Otley}%
+      }
+      \strng{namehash}{855c556c76ab8e43b83f687de402512a}
+      \strng{fullhash}{855c556c76ab8e43b83f687de402512a}
+      \strng{fullhashraw}{855c556c76ab8e43b83f687de402512a}
+      \strng{bibnamehash}{855c556c76ab8e43b83f687de402512a}
+      \strng{authorbibnamehash}{855c556c76ab8e43b83f687de402512a}
+      \strng{authornamehash}{855c556c76ab8e43b83f687de402512a}
+      \strng{authorfullhash}{855c556c76ab8e43b83f687de402512a}
+      \strng{authorfullhashraw}{855c556c76ab8e43b83f687de402512a}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy in America}
+      \field{year}{1840}
+    \endentry
+    \entry{vdem2024}{report}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4112feea6b70ff0c5119b6be1834a572}{%
+           family={{V-Dem Institute}},
+           familyi={V\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {V-Dem Institute, University of Gothenburg}%
+      }
+      \list{location}{1}{%
+        {Gothenburg}%
+      }
+      \strng{namehash}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{fullhash}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{fullhashraw}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{bibnamehash}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{authorbibnamehash}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{authornamehash}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{authorfullhash}{4112feea6b70ff0c5119b6be1834a572}
+      \strng{authorfullhashraw}{4112feea6b70ff0c5119b6be1834a572}
+      \field{sortinit}{V}
+      \field{sortinithash}{afb52128e5b4dc4b843768c0113d673b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Democracy Report 2024: Democracy Winning and Losing at the Ballot}
+      \field{year}{2024}
+    \endentry
+    \entry{bashiriyeh2001}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=150fc6e28532196aca3249918ee68d0d}{%
+           family={بشیریه},
+           familyi={ب\bibinitperiod},
+           given={حسین},
+           giveni={ح\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {نشر نگاه معاصر}%
+      }
+      \strng{namehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{fullhash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{fullhashraw}{150fc6e28532196aca3249918ee68d0d}
+      \strng{bibnamehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authorbibnamehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authornamehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authorfullhash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authorfullhashraw}{150fc6e28532196aca3249918ee68d0d}
+      \field{extraname}{1}
+      \field{sortinit}{ب}
+      \field{sortinithash}{a7746ce4093aac206c878b0eec65a655}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{آموزش دانش سیاسی}
+      \field{year}{1380}
+      \keyw{persian}
+    \endentry
+    \entry{bashiriyeh2010}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=150fc6e28532196aca3249918ee68d0d}{%
+           family={بشیریه},
+           familyi={ب\bibinitperiod},
+           given={حسین},
+           giveni={ح\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {نشر نگاه معاصر}%
+      }
+      \strng{namehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{fullhash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{fullhashraw}{150fc6e28532196aca3249918ee68d0d}
+      \strng{bibnamehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authorbibnamehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authornamehash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authorfullhash}{150fc6e28532196aca3249918ee68d0d}
+      \strng{authorfullhashraw}{150fc6e28532196aca3249918ee68d0d}
+      \field{extraname}{2}
+      \field{sortinit}{ب}
+      \field{sortinithash}{a7746ce4093aac206c878b0eec65a655}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{دیباچه‌ای بر جامعه‌شناسی سیاسی ایران: دوره جمهوری اسلامی}
+      \field{year}{1389}
+      \keyw{persian}
+    \endentry
+    \entry{hajjarian2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=548eaf62c828e2f91cee933c53199d29}{%
+           family={حجاریان},
+           familyi={ح\bibinitperiod},
+           given={سعید},
+           giveni={س\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {انتشارات طرح نو}%
+      }
+      \strng{namehash}{548eaf62c828e2f91cee933c53199d29}
+      \strng{fullhash}{548eaf62c828e2f91cee933c53199d29}
+      \strng{fullhashraw}{548eaf62c828e2f91cee933c53199d29}
+      \strng{bibnamehash}{548eaf62c828e2f91cee933c53199d29}
+      \strng{authorbibnamehash}{548eaf62c828e2f91cee933c53199d29}
+      \strng{authornamehash}{548eaf62c828e2f91cee933c53199d29}
+      \strng{authorfullhash}{548eaf62c828e2f91cee933c53199d29}
+      \strng{authorfullhashraw}{548eaf62c828e2f91cee933c53199d29}
+      \field{sortinit}{ح}
+      \field{sortinithash}{a64e816f9f45ac150d9ca00dddb93447}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{از شاهد قدسی تا شاهد بازاری}
+      \field{year}{1379}
+      \keyw{persian}
+    \endentry
+    \entry{khomeini1970}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ec0198900faa23087b2e08e93aaa5668}{%
+           family={خمینی},
+           familyi={خ\bibinitperiod},
+           given={روح‌الله},
+           giveni={ر\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{fullhash}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{fullhashraw}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{bibnamehash}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{authorbibnamehash}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{authornamehash}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{authorfullhash}{ec0198900faa23087b2e08e93aaa5668}
+      \strng{authorfullhashraw}{ec0198900faa23087b2e08e93aaa5668}
+      \field{sortinit}{خ}
+      \field{sortinithash}{62fcc054c485eead95cceeee264b799b}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{مجموعهٔ سخنرانی‌های نجف؛ بازنشر مؤسسهٔ تنظیم و نشر آثار امام خمینی}
+      \field{title}{حکومت اسلامی: ولایت فقیه}
+      \field{year}{1348}
+      \keyw{persian}
+    \endentry
+    \entry{zibakalam2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=df7fbc0f4c1527e27e6aa3455edb5d21}{%
+           family={زیباکلام},
+           familyi={ز\bibinitperiod},
+           given={صادق},
+           giveni={ص\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {انتشارات روزنه}%
+      }
+      \strng{namehash}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{fullhash}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{fullhashraw}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{bibnamehash}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{authorbibnamehash}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{authornamehash}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{authorfullhash}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \strng{authorfullhashraw}{df7fbc0f4c1527e27e6aa3455edb5d21}
+      \field{sortinit}{ز}
+      \field{sortinithash}{fa3608d76323cf721e1e8d4775d64616}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{ما چگونه ما شدیم}
+      \field{year}{1378}
+      \keyw{persian}
+    \endentry
+    \entry{tabatabai2003}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d081640608fcc1ee9b1cdee97ae2cd28}{%
+           family={طباطبایی},
+           familyi={ط\bibinitperiod},
+           given={جواد},
+           giveni={ج\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {نشر نگاه معاصر}%
+      }
+      \strng{namehash}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{fullhash}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{fullhashraw}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{bibnamehash}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{authorbibnamehash}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{authornamehash}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{authorfullhash}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \strng{authorfullhashraw}{d081640608fcc1ee9b1cdee97ae2cd28}
+      \field{sortinit}{ط}
+      \field{sortinithash}{2a1ac5af9ffb09e71199d398be6b4fa6}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{دیباچه‌ای بر نظریه انحطاط ایران}
+      \field{year}{1380}
+      \keyw{persian}
+    \endentry
+    \entry{katouzian2009}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=b2d2cba3093f8c7bb2d7670bace1b414}{%
+           family={کاتوزیان},
+           familyi={ک\bibinitperiod},
+           given={محمدعلی\bibnamedelima همایون},
+           giveni={م\bibinitperiod\bibinitdelim ه\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {نشر نی}%
+      }
+      \strng{namehash}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{fullhash}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{fullhashraw}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{bibnamehash}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{authorbibnamehash}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{authornamehash}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{authorfullhash}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \strng{authorfullhashraw}{b2d2cba3093f8c7bb2d7670bace1b414}
+      \field{sortinit}{ک}
+      \field{sortinithash}{c1395a545f6d03d17c15e87747ce1873}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{تضاد دولت و ملت: نظریه تاریخ و سیاست در ایران}
+      \field{year}{1380}
+      \keyw{persian}
+    \endentry
+    \entry{kadivar2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=08cb7511d12408fbdddbed8ff8780195}{%
+           family={کدیور},
+           familyi={ک\bibinitperiod},
+           given={محسن},
+           giveni={م\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {نشر نی}%
+      }
+      \strng{namehash}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{fullhash}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{fullhashraw}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{bibnamehash}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{authorbibnamehash}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{authornamehash}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{authorfullhash}{08cb7511d12408fbdddbed8ff8780195}
+      \strng{authorfullhashraw}{08cb7511d12408fbdddbed8ff8780195}
+      \field{sortinit}{ک}
+      \field{sortinithash}{c1395a545f6d03d17c15e87747ce1873}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{نظریه‌های دولت در فقه شیعه}
+      \field{year}{1376}
+      \keyw{persian}
+    \endentry
+    \entry{ganji2000}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=7f20a82ea9a2a8a3ceb4d76bdd530edd}{%
+           family={گنجی},
+           familyi={گ\bibinitperiod},
+           given={اکبر},
+           giveni={ا\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {تهران}%
+      }
+      \list{publisher}{1}{%
+        {انتشارات طرح نو}%
+      }
+      \strng{namehash}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{fullhash}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{fullhashraw}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{bibnamehash}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{authorbibnamehash}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{authornamehash}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{authorfullhash}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \strng{authorfullhashraw}{7f20a82ea9a2a8a3ceb4d76bdd530edd}
+      \field{sortinit}{گ}
+      \field{sortinithash}{f0819bdadb6df768e91d5ad12a86da60}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{عالیجناب سرخ‌پوش و عالیجنابان خاکستری}
+      \field{year}{1378}
+      \keyw{persian}
+    \endentry
+    \entry{constitution1358}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=91e32e3960e06ae6d78782cf8da9b3a1}{%
+           family={{مجلس بررسی نهایی قانون اساسی جمهوری اسلامی ایران}},
+           familyi={م\bibinitperiod}}}%
+      }
+      \strng{namehash}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{fullhash}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{fullhashraw}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{bibnamehash}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{authorbibnamehash}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{authornamehash}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{authorfullhash}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \strng{authorfullhashraw}{91e32e3960e06ae6d78782cf8da9b3a1}
+      \field{sortinit}{م}
+      \field{sortinithash}{9d7daddf3185b386701be75afb962d84}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{با اصلاحات و بازنگری‌های مصوب ۱۳۶۸}
+      \field{title}{قانون اساسی جمهوری اسلامی ایران}
+      \field{year}{1358}
+      \keyw{persian}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
