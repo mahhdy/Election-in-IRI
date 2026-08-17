@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">گفتمانِ عاملیتِ مؤثرِ جمعی: هفت چارچوبِ مفهومی</text>
+<text x="960.0" y="74" class="subtitle">چگونه جوامع، وضعیتِ مطلوبِ حکمرانیِ خود را می‌سازند</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 50 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">پیوست پ: عاملیت</text>
+<rect x="210" y="175" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="219" r="22" fill="#d4af37"/>
+<text x="270" y="226" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۱</text>
+<text x="960" y="228" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >جامعه‌ی جنبشی  در برابر  جامعه‌ی اعتراضی</text>
+<rect x="210" y="275" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="319" r="22" fill="#d4af37"/>
+<text x="270" y="326" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۲</text>
+<text x="960" y="328" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >جامعه‌ی مدنی  در برابر  جامعه‌ی توده‌ای</text>
+<rect x="210" y="375" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="419" r="22" fill="#d4af37"/>
+<text x="270" y="426" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۳</text>
+<text x="960" y="428" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >نگرشِ پروسه‌محور  در برابر  نگرشِ پروژه‌محور به تحول</text>
+<rect x="210" y="475" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="519" r="22" fill="#d4af37"/>
+<text x="270" y="526" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۴</text>
+<text x="960" y="528" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >جامعه‌ی مولکولی  در برابر  جامعه‌ی اتمی</text>
+<rect x="210" y="575" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="619" r="22" fill="#d4af37"/>
+<text x="270" y="626" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۵</text>
+<text x="960" y="628" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >مدرنیته‌ی جامعه‌محور  در برابر  مدرنیته‌ی نخبه‌محور</text>
+<rect x="210" y="675" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="719" r="22" fill="#d4af37"/>
+<text x="270" y="726" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۶</text>
+<text x="960" y="728" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >همبستگیِ ارگانیک  در برابر  همبستگیِ مکانیکی</text>
+<rect x="210" y="775" width="1500" height="88" rx="12" class="glass2" filter="url(#sh)"/>
+<circle cx="270" cy="819" r="22" fill="#d4af37"/>
+<text x="270" y="826" fill="#0a0e27" font-size="18" font-weight="900" text-anchor="middle" >۷</text>
+<text x="960" y="828" fill="#ffffff" font-size="17" font-weight="600" text-anchor="middle" >حقِ برساختی (با تأکیدِ هنجاری)  در برابر  حقِ طبیعیِ صرف</text>
+<rect x="210" y="895" width="1500" height="150" rx="14" class="glass" filter="url(#sh)"/>
+<text x="960" y="935" fill="#d4af37" font-size="16" font-weight="700" text-anchor="middle" >پیوند با انتخابات: هر هفت دوگانه، ظرفیتِ یک جامعه برای تبدیلِ</text>
+<text x="960" y="970" fill="#d4af37" font-size="16" font-weight="700" text-anchor="middle" >مشارکتِ انتخاباتی به تغییرِ پایدار و عاملیتِ مؤثرِ جمعی را تعیین می‌کند</text>
+<text x="960" y="1005" fill="rgba(255,255,255,0.55)" font-size="13.5" font-weight="400" text-anchor="middle" >نه صرفاً یک بحثِ جامعه‌شناختیِ انتزاعی، بلکه ابزاری تحلیلی برای فهمِ آینده‌ی مشارکتِ سیاسی در ایران</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: پیوست پ: «گفتمان عاملیت مؤثر جمعی و شکل‌گیری و تحول جوامع»</text>
+</svg>

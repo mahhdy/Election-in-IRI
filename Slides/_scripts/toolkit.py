@@ -25,6 +25,14 @@ def esc(s):
     return html.escape(str(s), quote=False)
 
 
+_FA_DIGITS = str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫")
+
+
+def fa_num(x):
+    """تبدیل هر عدد یا رشته‌ی حاویِ رقمِ لاتین به معادلِ فارسی (برای همه‌ی مقادیرِ عددیِ نمایشی)."""
+    return str(x).translate(_FA_DIGITS)
+
+
 def rl(s):
     """پیچیدن یک رشته‌ی فارسی/عربی درون بلوکِ متنیِ RTL امن (برای استفاده مستقیم به‌عنوان متن SVG کافی است چون dir=rtl فعال است)."""
     return esc(s)
@@ -63,6 +71,9 @@ COMMON_DEFS = """
   </radialGradient>
   <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
   <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="%(GOLD)s"/>
+  </marker>
 </defs>
 """ % {"GOLD": GOLD}
 
@@ -158,7 +169,7 @@ def bar_chart_vertical(x, y, w, h, categories, values, max_value=100, color=GOLD
         by = y + h - bh
         col = color if not bar_color2 else (color if i % 2 == 0 else bar_color2)
         out += f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="4" fill="{col}"/>\n'
-        out += text(bx + bw / 2, by - 8, f"{v}{value_suffix}", size=val_size, color=col, weight=900)
+        out += text(bx + bw / 2, by - 8, f"{fa_num(v)}{value_suffix}", size=val_size, color=col, weight=900)
         out += text(bx + bw / 2, y + h + 20, str(c), size=cat_size, color="rgba(255,255,255,0.6)", weight=400)
     return out
 
@@ -184,7 +195,7 @@ def line_chart(x, y, w, h, categories, values, max_value=5, min_value=0, color=G
     out += f'<path d="{path}" fill="none" stroke="{color}" stroke-width="3.5" opacity="0.9"/>\n'
     for i, (px, py) in enumerate(pts):
         out += f'<circle cx="{px:.1f}" cy="{py:.1f}" r="7" fill="{color}" stroke="{pc}" stroke-width="2"/>\n'
-        out += text(px, py - 16, val_fmt.format(values[i]), size=13, color=color, weight=900)
+        out += text(px, py - 16, fa_num(val_fmt.format(values[i])), size=13, color=color, weight=900)
         out += text(px, y + h + 22, str(categories[i]), size=cat_size, color="rgba(255,255,255,0.6)")
     return out
 
@@ -204,29 +215,31 @@ def pyramid(x_center, y_bottom, level_w, level_h, gap, labels, colors, sub_label
 
 def table_grid(x, y, w, row_h, headers, rows, col_widths=None, header_color=GOLD,
                font_size=13, zebra=True, header_size=13):
-    """جدول ساده‌ی چندستونی با رأس طلایی و ردیف‌های زبرا؛ col_widths نسبت‌هاست (جمع=۱)."""
+    """جدول ساده‌ی چندستونی با رأس طلایی و ردیف‌های زبرا؛ col_widths نسبت‌هاست (جمع=۱).
+    ترتیب ستون‌ها راست‌به‌چپ است (ستون اولِ آرایه، راست‌ترین ستون) — مطابق قاعده‌ی جدول فارسی."""
     n_cols = len(headers)
     if col_widths is None:
         col_widths = [1 / n_cols] * n_cols
     col_px = [w * cwf for cwf in col_widths]
+    # محاسبه‌ی x چپِ هر ستون از راست به چپ (ستون ۰ در راست‌ترین موقعیت قرار می‌گیرد)
+    col_left = [0] * n_cols
+    cursor = x + w
+    for i in range(n_cols):
+        cursor -= col_px[i]
+        col_left[i] = cursor
     out = ""
-    # header row
-    cx = x
     out += f'<rect x="{x}" y="{y}" width="{w}" height="{row_h}" rx="6" fill="rgba(212,175,55,0.12)"/>\n'
     for i, h_ in enumerate(headers):
-        out += text(cx + col_px[i] / 2, y + row_h / 2 + header_size * 0.35, h_, size=header_size, color=header_color, weight=700)
-        cx += col_px[i]
+        out += text(col_left[i] + col_px[i] / 2, y + row_h / 2 + header_size * 0.35, h_, size=header_size, color=header_color, weight=700)
     # body rows
     for r, row in enumerate(rows):
         ry = y + row_h * (r + 1)
         if zebra and r % 2 == 1:
             out += f'<rect x="{x}" y="{ry}" width="{w}" height="{row_h}" fill="rgba(255,255,255,0.02)"/>\n'
-        cx = x
         for i, cell in enumerate(row):
             color = cell[1] if isinstance(cell, tuple) else "rgba(255,255,255,0.85)"
             val = cell[0] if isinstance(cell, tuple) else cell
-            out += text(cx + col_px[i] / 2, ry + row_h / 2 + font_size * 0.35, val, size=font_size, color=color, weight=500 if i == 0 else 400)
-            cx += col_px[i]
+            out += text(col_left[i] + col_px[i] / 2, ry + row_h / 2 + font_size * 0.35, val, size=font_size, color=color, weight=500 if i == 0 else 400)
         out += f'<line x1="{x}" y1="{ry+row_h}" x2="{x+w}" y2="{ry+row_h}" stroke="rgba(255,255,255,0.05)"/>\n'
     return out, y + row_h * (len(rows) + 1)
 
@@ -240,7 +253,7 @@ def vertical_flow(x_center, y_top, box_w, box_h, gap, steps, colors=None):
         yy = y_top + i * (box_h + gap)
         out += glass_card(x_center - box_w/2, yy, box_w, box_h, rx=10, cls="glass2", shadow=False)
         out += f'<circle cx="{x_center + box_w/2 - 24}" cy="{yy+box_h/2}" r="15" fill="{GOLD}"/>\n'
-        out += text(x_center + box_w/2 - 24, yy + box_h/2 + 5, str(i+1), size=15, color=NAVY, weight=900)
+        out += text(x_center + box_w/2 - 24, yy + box_h/2 + 5, fa_num(i+1), size=15, color=NAVY, weight=900)
         out += text(x_center - 20, yy + box_h/2 + 5, s, size=14.5, color=WHITE, weight=600, anchor="middle")
         if i < n - 1:
             out += f'<line x1="{x_center}" y1="{yy+box_h}" x2="{x_center}" y2="{yy+box_h+gap}" stroke="{GOLD}" stroke-width="2" opacity="0.5"/>\n'

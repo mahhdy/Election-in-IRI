@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">شش سنتِ نظریِ دموکراسی و جایگاهِ انتخابات</text>
+<text x="960.0" y="74" class="subtitle">از حداقل‌گراییِ رویه‌ای تا آرمان‌های مشورتی، مشارکتی، و آگونیستی</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 09 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۲: نظریه‌های دموکراسی</text>
+<rect x="160" y="150" width="1600" height="88" rx="6" fill="rgba(212,175,55,0.12)"/>
+<text x="1600.0" y="198.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >سنت نظری</text>
+<text x="1264.0" y="198.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >متفکر کلیدی</text>
+<text x="624.0" y="198.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >نقشِ انتخابات</text>
+<text x="1600.0" y="287.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="500" text-anchor="middle" >حداقلی-رویه‌ای</text>
+<text x="1264.0" y="287.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >شومپیتر</text>
+<text x="624.0" y="287.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >صرفاً سازوکارِ رقابتِ نخبگان برای کسبِ قدرت؛ نه بیان اراده‌ی عمومی</text>
+<line x1="160" y1="326" x2="1760" y2="326" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="326" width="1600" height="88" fill="rgba(255,255,255,0.02)"/>
+<text x="1600.0" y="375.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="500" text-anchor="middle" >چندسالاری</text>
+<text x="1264.0" y="375.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >رابرت دال</text>
+<text x="624.0" y="375.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >هشت شرط نهادی از جمله رقابتِ آزادِ رهبران بر سرِ آرا</text>
+<line x1="160" y1="414" x2="1760" y2="414" stroke="rgba(255,255,255,0.05)"/>
+<text x="1600.0" y="463.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="500" text-anchor="middle" >مشارکتی</text>
+<text x="1264.0" y="463.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >کارول پیتمن</text>
+<text x="624.0" y="463.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >مشارکتِ گسترده در همه‌ی سطوح، نه فقط روزِ رأی‌گیری، به‌مثابه‌ی پرورشِ شهروندی</text>
+<line x1="160" y1="502" x2="1760" y2="502" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="502" width="1600" height="88" fill="rgba(255,255,255,0.02)"/>
+<text x="1600.0" y="551.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="500" text-anchor="middle" >مشورتی</text>
+<text x="1264.0" y="551.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >یورگن هابرماس</text>
+<text x="624.0" y="551.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >کیفیتِ گفت‌وگوی عمومیِ پیش از رأی، به‌اندازه‌ی خودِ رأی اهمیت دارد</text>
+<line x1="160" y1="590" x2="1760" y2="590" stroke="rgba(255,255,255,0.05)"/>
+<text x="1600.0" y="639.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="500" text-anchor="middle" >معرفتی</text>
+<text x="1264.0" y="639.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >چندگانه</text>
+<text x="624.0" y="639.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >انتخابات ابزارِ نزدیک‌شدن به بهترین تصمیمِ جمعی، نه صرفاً بیانِ ترجیح</text>
+<line x1="160" y1="678" x2="1760" y2="678" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="678" width="1600" height="88" fill="rgba(255,255,255,0.02)"/>
+<text x="1600.0" y="727.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="500" text-anchor="middle" >آگونیستی</text>
+<text x="1264.0" y="727.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >شانتال موف</text>
+<text x="624.0" y="727.25" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >سیاست، عرصه‌ی کشمکشِ هویت‌های رقیب است، نه اجماعِ نهایی</text>
+<line x1="160" y1="766" x2="1760" y2="766" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="796" width="1600" height="150" rx="14" class="glass" filter="url(#sh)"/>
+<text x="960" y="836" fill="#d4af37" font-size="17" font-weight="700" text-anchor="middle" >این کتاب هیچ‌یک از این سنت‌ها را به‌تنهایی مبنا قرار نمی‌دهد</text>
+<text x="960" y="871.0" fill="rgba(255,255,255,0.75)" font-size="14.5" font-weight="400" text-anchor="middle" >بلکه از تلاقیِ آن‌ها، چهار کارکردِ بنیادینِ انتخابات (اسلاید بعد) و مدلِ ارزیابیِ چندسطحیِ</text>
+<text x="960" y="891.5" fill="rgba(255,255,255,0.75)" font-size="14.5" font-weight="400" text-anchor="middle" >فصل سوم را می‌سازد. بحثِ تفصیلیِ هر سنت و مناظراتِ درونیِ آن، در پیوستِ ب کتاب آمده است.</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۲؛ پیوست ب برای بسط تفصیلی</text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">هفت انتخاباتِ برجسته‌ی ریاست‌جمهوری</text>
+<text x="960.0" y="74" class="subtitle">از نخستین دوره تا انتخاباتِ اضطراریِ ۱۴۰۳</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 24 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۵: تاریخ انتخابات</text>
+<rect x="160" y="170" width="1600" height="108" rx="6" fill="rgba(212,175,55,0.12)"/>
+<text x="1656.0" y="228.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >سال</text>
+<text x="1424.0" y="228.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >منتخب</text>
+<text x="1200.0" y="228.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >مشارکت</text>
+<text x="632.0" y="228.55" fill="#d4af37" font-size="13" font-weight="700" text-anchor="middle" >زمینه‌ی کلیدی</text>
+<text x="1656.0" y="337.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۳۵۸</text>
+<text x="1424.0" y="337.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >بنی‌صدر</text>
+<text x="1200.0" y="337.075" fill="#d4af37" font-size="14.5" font-weight="400" text-anchor="middle" >۶۷٪</text>
+<text x="632.0" y="337.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >نخستین انتخابات؛ فضای انقلابیِ پرشور با محدودیتِ مشارکتِ چپ و لیبرال</text>
+<line x1="160" y1="386" x2="1760" y2="386" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="386" width="1600" height="108" fill="rgba(255,255,255,0.02)"/>
+<text x="1656.0" y="445.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۳۶۰ (مهر)</text>
+<text x="1424.0" y="445.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >خامنه‌ای</text>
+<text x="1200.0" y="445.075" fill="#d4af37" font-size="14.5" font-weight="400" text-anchor="middle" >۷۴٪</text>
+<text x="632.0" y="445.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >پس از ترورِ رجایی؛ در بحبوحه‌ی جنگِ ایران و عراق</text>
+<line x1="160" y1="494" x2="1760" y2="494" stroke="rgba(255,255,255,0.05)"/>
+<text x="1656.0" y="553.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۳۷۶</text>
+<text x="1424.0" y="553.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >خاتمی</text>
+<text x="1200.0" y="553.075" fill="#2ecc71" font-size="14.5" font-weight="400" text-anchor="middle" >۸۰٪</text>
+<text x="632.0" y="553.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >«دوم خرداد»؛ پیروزیِ غیرمنتظره؛ اوجِ مشارکت در تاریخِ ج.ا.</text>
+<line x1="160" y1="602" x2="1760" y2="602" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="602" width="1600" height="108" fill="rgba(255,255,255,0.02)"/>
+<text x="1656.0" y="661.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۳۸۸</text>
+<text x="1424.0" y="661.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >احمدی‌نژاد (۲)</text>
+<text x="1200.0" y="661.075" fill="#d4af37" font-size="14.5" font-weight="400" text-anchor="middle" >۸۵٪</text>
+<text x="632.0" y="661.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >بحرانی‌ترین انتخابات؛ اعتراضِ گسترده‌ی «جنبش سبز» به نتایج</text>
+<line x1="160" y1="710" x2="1760" y2="710" stroke="rgba(255,255,255,0.05)"/>
+<text x="1656.0" y="769.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۳۹۲</text>
+<text x="1424.0" y="769.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >روحانی</text>
+<text x="1200.0" y="769.075" fill="#d4af37" font-size="14.5" font-weight="400" text-anchor="middle" >۷۳٪</text>
+<text x="632.0" y="769.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >بازگشتِ میانه‌روها پس از سرکوبِ پساانتخاباتیِ ۱۳۸۸</text>
+<line x1="160" y1="818" x2="1760" y2="818" stroke="rgba(255,255,255,0.05)"/>
+<rect x="160" y="818" width="1600" height="108" fill="rgba(255,255,255,0.02)"/>
+<text x="1656.0" y="877.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۴۰۰</text>
+<text x="1424.0" y="877.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >رئیسی</text>
+<text x="1200.0" y="877.075" fill="#e74c3c" font-size="14.5" font-weight="400" text-anchor="middle" >۴۹٪</text>
+<text x="632.0" y="877.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >پایین‌ترین مشارکتِ رسمی تا آن زمان؛ ردِ صلاحیتِ گسترده؛ +۳ میلیون رأیِ سفید/باطل</text>
+<line x1="160" y1="926" x2="1760" y2="926" stroke="rgba(255,255,255,0.05)"/>
+<text x="1656.0" y="985.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="500" text-anchor="middle" >۱۴۰۳</text>
+<text x="1424.0" y="985.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >پزشکیان</text>
+<text x="1200.0" y="985.075" fill="#e74c3c" font-size="14.5" font-weight="400" text-anchor="middle" >۴۰/۵۰٪</text>
+<text x="632.0" y="985.075" fill="rgba(255,255,255,0.85)" font-size="14.5" font-weight="400" text-anchor="middle" >پس از سقوطِ بالگرد و درگذشتِ رئیسی؛ کمترین مشارکتِ دورِ اول در تاریخ</text>
+<line x1="160" y1="1034" x2="1760" y2="1034" stroke="rgba(255,255,255,0.05)"/>
+<text x="960" y="1074" fill="rgba(255,255,255,0.5)" font-size="14" font-weight="400" text-anchor="middle" >جدولِ کامل ۱۴ دوره در فصل ۵ کتاب آمده است — این جدول، هفت نقطه‌ی برجسته را نشان می‌دهد</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۵، جدول «ادوار انتخابات ریاست‌جمهوری در جمهوری اسلامی ایران»</text>
+</svg>

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">ساختارِ «مشروعیتِ دوگانه»</text>
+<text x="960.0" y="74" class="subtitle">دو ستونِ موازیِ قدرت: منتخب در برابرِ منصوب</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 21 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۴: ساختار حقوقی-نهادی</text>
+<text x="1420" y="150" fill="#d4af37" font-size="22" font-weight="900" text-anchor="middle" >منتخب — مشروعیتِ مردمی</text>
+<rect x="1060" y="200" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<text x="1420" y="250" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >رئیس‌جمهور و کابینه</text>
+<rect x="1060" y="300" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<text x="1420" y="350" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >نمایندگانِ مجلس شورای اسلامی</text>
+<rect x="1060" y="400" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<text x="1420" y="450" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >اعضای شوراهای شهر و روستا</text>
+<rect x="1060" y="500" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<text x="1420" y="550" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >اعضای مجلسِ خبرگانِ رهبری*</text>
+<text x="1420" y="620" fill="rgba(255,255,255,0.45)" font-size="12" font-weight="400" text-anchor="middle" >* اعضای خبرگان نیز خود زیرِ نظارتِ استصوابیِ همان نهادِ منصوب رهبری‌اند</text>
+<text x="500" y="150" fill="#e74c3c" font-size="22" font-weight="900" text-anchor="middle" >منصوب — مشروعیتِ دینی-انتصابی</text>
+<rect x="140" y="200" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<rect x="854" y="200" width="6" height="80" fill="#e74c3c"/>
+<text x="500" y="250" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >رهبری (فرماندهیِ کل قوا)</text>
+<rect x="140" y="300" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<rect x="854" y="300" width="6" height="80" fill="#e74c3c"/>
+<text x="500" y="350" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >فقهای شورای نگهبان (نصبِ مستقیمِ رهبری)</text>
+<rect x="140" y="400" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<rect x="854" y="400" width="6" height="80" fill="#e74c3c"/>
+<text x="500" y="450" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >رئیسِ قوه‌ی قضائیه و رؤسای دستگاه‌های تابعه</text>
+<rect x="140" y="500" width="720" height="80" rx="10" class="glass2" filter="url(#sh)"/>
+<rect x="854" y="500" width="6" height="80" fill="#e74c3c"/>
+<text x="500" y="550" fill="#ffffff" font-size="16.5" font-weight="600" text-anchor="middle" >رئیسِ صداوسیما، فرماندهانِ نظامی و انتظامی</text>
+<line x1="960" y1="190" x2="960" y2="620" stroke="rgba(255,255,255,0.15)" stroke-dasharray="6,5"/>
+<rect x="210" y="660" width="1500" height="250" rx="16" class="glass" filter="url(#sh)"/>
+<text x="960" y="705" fill="#d4af37" font-size="18" font-weight="800" text-anchor="middle" >چرا این ساختار محدودیتِ ساختاریِ اثرگذاریِ انتخابات را می‌سازد</text>
+<text x="960" y="750" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >حتی اگر تمامیِ نهادهای ستونِ راست با رأیِ آزادِ مردم پر شوند، حوزه‌های کلیدیِ</text>
+<text x="960" y="777" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >سیاست‌گذاری — سیاستِ خارجی، سیاستِ هسته‌ای، رسانه‌ی ملی، نیروهای مسلح — همچنان در</text>
+<text x="960" y="804" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >اختیارِ نهادهایی می‌ماند که مستقیماً پاسخ‌گوی نتیجه‌ی انتخابات نیستند.</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۴ و ۶؛ مفهوم «الگوی مشروعیت دوگانه»</text>
+</svg>

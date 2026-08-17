@@ -6,12 +6,21 @@ IW, IH = 1080, 1080
 GOLD = "#d4af37"
 RED = "#e74c3c"
 GREEN = "#2ecc71"
+ORANGE = "#ff9800"
+BLUE = "#00b4d8"
 WHITE = "#ffffff"
 NAVY = "#0a0e27"
 
 
 def esc(s):
     return html.escape(str(s), quote=False)
+
+
+_FA_DIGITS = str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫")
+
+
+def fa_num(x):
+    return str(x).translate(_FA_DIGITS)
 
 
 def text(x, y, s, size=16, color=WHITE, weight=400, anchor="middle"):
@@ -80,19 +89,20 @@ def gold_rule(y=520, w=340):
 
 
 def bottom_line(lines, y=880, size=23, highlight=None):
-    """جمله‌ی پایانیِ برداشت کلیدی، با امکان هایلایت رنگی برای یک تکه‌متن با {H}...{/H}."""
+    """جمله‌ی پایانیِ برداشت کلیدی، با امکان هایلایتِ رنگی برای یک یا چند تکه‌متن با {H}...{/H}."""
+    import re
     out = ""
     lh = size * 1.45
     for i, ln in enumerate(lines):
         yy = y + i * lh
         if "{H}" in ln:
-            pre, rest = ln.split("{H}")
-            mid, post = rest.split("{/H}")
-            # ساده: رندر بخش‌ها پشت‌سرهم با تراز وسط تقریبی (svg text-anchor middle با tspan)
+            parts = re.split(r"(\{H\}.*?\{/H\})", ln)
             out += f'<text x="{IW/2}" y="{yy}" text-anchor="middle" font-size="{size}">'
-            out += f'<tspan fill="rgba(255,255,255,0.85)">{esc(pre)}</tspan>'
-            out += f'<tspan fill="{GOLD}" font-weight="700">{esc(mid)}</tspan>'
-            out += f'<tspan fill="rgba(255,255,255,0.85)">{esc(post)}</tspan>'
+            for p in parts:
+                if p.startswith("{H}") and p.endswith("{/H}"):
+                    out += f'<tspan fill="{GOLD}" font-weight="700">{esc(p[3:-4])}</tspan>'
+                elif p:
+                    out += f'<tspan fill="rgba(255,255,255,0.85)">{esc(p)}</tspan>'
             out += '</text>\n'
         else:
             out += text(IW / 2, yy, ln, size=size, color="rgba(255,255,255,0.85)")
@@ -100,7 +110,7 @@ def bottom_line(lines, y=880, size=23, highlight=None):
 
 
 def page_no(n, total=12):
-    return text(IW - 95, IH - 78, f"{n} / {total}", size=22, color="rgba(255,255,255,0.32)", weight=700, anchor="end")
+    return text(IW - 95, IH - 78, f"{fa_num(n)} / {fa_num(total)}", size=22, color="rgba(255,255,255,0.32)", weight=700, anchor="end")
 
 
 def stat_box(x, y, w, h, value, label, color=GOLD, value_size=40, label_size=15):
@@ -120,6 +130,6 @@ def bars_row(x, y, w, h, cats, vals, max_v, colors):
         bx = x + i * gap + (gap - bw) / 2
         by = y + h - bh
         out += f'<rect x="{bx:.1f}" y="{by:.1f}" width="{bw:.1f}" height="{bh:.1f}" rx="6" fill="{colors[i]}"/>\n'
-        out += text(bx + bw/2, by - 12, str(v), size=22, color=colors[i], weight=900)
+        out += text(bx + bw/2, by - 12, fa_num(v), size=22, color=colors[i], weight=900)
         out += text(bx + bw/2, y + h + 30, c, size=15, color="rgba(255,255,255,0.6)")
     return out

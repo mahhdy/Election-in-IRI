@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">دولتِ پنهان و نهادهای موازی</text>
+<text x="960.0" y="74" class="subtitle">شبکه‌ای از نهادهای غیرمنتخب که مستقل از نتیجه‌ی صندوق عمل می‌کنند</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 36 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۶: تحلیل همه‌جانبه</text>
+<circle cx="960" cy="560" r="120" fill="rgba(212,175,55,0.15)" stroke="#d4af37" stroke-width="2"/>
+<text x="960" y="550" fill="#d4af37" font-size="22" font-weight="900" text-anchor="middle" >دولتِ</text>
+<text x="960" y="585" fill="#d4af37" font-size="22" font-weight="900" text-anchor="middle" >پنهان</text>
+<line x1="960" y1="560" x2="960" y2="250" stroke="#d4af37" stroke-width="2" opacity="0.5"/>
+<rect x="730.0" y="155.0" width="460" height="190" rx="14" class="glass2" filter="url(#sh)"/>
+<text x="960" y="193.0" fill="#d4af37" font-size="16.5" font-weight="800" text-anchor="middle" >رهبری و بیتِ رهبری</text>
+<text x="960" y="230.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >فرماندهیِ کل قوا؛ نصب/عزلِ رؤسای قوایِ</text>
+<text x="960" y="249.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >مهم، فرماندهانِ نظامی، رئیسِ صداوسیما،</text>
+<text x="960" y="268.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >فقهای شورای نگهبان</text>
+<line x1="960" y1="560" x2="1470" y2="560" stroke="#e74c3c" stroke-width="2" opacity="0.5"/>
+<rect x="1240.0" y="465.0" width="460" height="190" rx="14" class="glass2" filter="url(#sh)"/>
+<text x="1470" y="503.0" fill="#e74c3c" font-size="16.5" font-weight="800" text-anchor="middle" >سپاهِ پاسدارانِ انقلابِ اسلامی</text>
+<text x="1470" y="540.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >فراتر از نقشِ نظامی-امنیتی؛ گستره‌ی</text>
+<text x="1470" y="559.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >قابل‌توجهی از اقتصاد، رسانه، و مهندسیِ</text>
+<text x="1470" y="578.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >اجتماعیِ فضای انتخاباتی از طریقِ بسیج</text>
+<line x1="960" y1="560" x2="960" y2="870" stroke="#00b4d8" stroke-width="2" opacity="0.5"/>
+<rect x="730.0" y="775.0" width="460" height="190" rx="14" class="glass2" filter="url(#sh)"/>
+<text x="960" y="813.0" fill="#00b4d8" font-size="16.5" font-weight="800" text-anchor="middle" >بنیادهای اقتصادیِ بزرگ</text>
+<text x="960" y="850.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >بنیادِ مستضعفان، ستادِ اجراییِ فرمانِ</text>
+<text x="960" y="869.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >امام، آستانِ قدس؛ زیرِ نظرِ رهبری، نه</text>
+<text x="960" y="888.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >دولتِ منتخب</text>
+<line x1="960" y1="560" x2="450" y2="560" stroke="#ff9800" stroke-width="2" opacity="0.5"/>
+<rect x="220.0" y="465.0" width="460" height="190" rx="14" class="glass2" filter="url(#sh)"/>
+<text x="450" y="503.0" fill="#ff9800" font-size="16.5" font-weight="800" text-anchor="middle" >صداوسیمای جمهوری اسلامی</text>
+<text x="450" y="540.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >رئیسِ آن مستقیماً از سویِ رهبری منصوب</text>
+<text x="450" y="559.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >می‌شود؛ نقشِ تعیین‌کننده در شکل‌دهی به</text>
+<text x="450" y="578.0" fill="rgba(255,255,255,0.78)" font-size="12.5" font-weight="400" text-anchor="middle" >میدانِ دیدِ عمومی از نامزدها</text>
+<rect x="1560" y="160" width="300" height="780" rx="14" class="glass" filter="url(#sh)"/>
+<text x="1710" y="210" fill="#d4af37" font-size="17" font-weight="700" text-anchor="middle" >پیامدِ تحلیلی</text>
+<text x="1710" y="260" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >حتی اگر رأی‌گیری</text>
+<text x="1710" y="280" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >کاملاً سالم برگزار شود</text>
+<text x="1710" y="300" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >و منتخبی اصلاح‌طلب</text>
+<text x="1710" y="320" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >انتخاب شود، حوزه‌های</text>
+<text x="1710" y="340" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >کلیدیِ</text>
+<text x="1710" y="360" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >سیاست‌گذاری—سیاستِ</text>
+<text x="1710" y="380" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >خارجی، هسته‌ای،</text>
+<text x="1710" y="400" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >رسانه‌ی ملی، نیروهای</text>
+<text x="1710" y="420" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >مسلح—در اختیارِ این</text>
+<text x="1710" y="440" fill="rgba(255,255,255,0.8)" font-size="13" font-weight="400" text-anchor="middle" >شبکه باقی می‌ماند</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۶، بخش «دولت پنهان و نهادهای موازی»؛ Buchta 2000; Golkar 2015; Harris 2017</text>
+</svg>

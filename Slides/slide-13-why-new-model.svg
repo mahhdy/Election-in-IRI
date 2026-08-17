@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">چرا میانگینِ ساده کافی نیست</text>
+<text x="960.0" y="74" class="subtitle">ضرورتِ یک مدلِ تازه برای ارزیابیِ کیفیتِ نهادیِ انتخابات</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 13 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۳: مدل ارزیابی کیفیت نهادی</text>
+<rect x="210" y="160" width="1500" height="300" rx="18" class="glass2" filter="url(#sh)"/>
+<text x="960" y="220" fill="#e74c3c" font-size="24" font-weight="900" text-anchor="middle" >منطقِ «ضعیف‌ترینِ حلقه‌ی زنجیره»</text>
+<text x="960" y="270" fill="rgba(255,255,255,0.85)" font-size="16" font-weight="400" text-anchor="middle" >اگر امتیازِ کل را میانگینِ سادۀ وزنیِ پنج سطح بگیریم، نظامی که رأی‌گیری</text>
+<text x="960" y="298" fill="rgba(255,255,255,0.85)" font-size="16" font-weight="400" text-anchor="middle" >(سطح ۳) را بی‌نقص اجرا می‌کند اما صلاحیت‌سنجی (سطح ۱) یا تصویبِ</text>
+<text x="960" y="326" fill="rgba(255,255,255,0.85)" font-size="16" font-weight="400" text-anchor="middle" >اعتبارنامه (سطح ۴) را نظام‌مند برای حذفِ رقبا به کار می‌گیرد، می‌تواند</text>
+<text x="960" y="354" fill="rgba(255,255,255,0.85)" font-size="16" font-weight="400" text-anchor="middle" >نمره‌ی نسبتاً بالایی کسب کند — نتیجه‌ای که با شهودِ نظریِ فصل یک</text>
+<text x="960" y="382" fill="rgba(255,255,255,0.85)" font-size="16" font-weight="400" text-anchor="middle" >ناسازگار است.</text>
+<rect x="210" y="500" width="720" height="260" rx="16" class="glass" filter="url(#sh)"/>
+<text x="570" y="545" fill="#d4af37" font-size="17" font-weight="800" text-anchor="middle" >مثالِ محسوس</text>
+<text x="570" y="585" fill="#2ecc71" font-size="16" font-weight="700" text-anchor="middle" >سطح ۳ (رأی‌گیری): ۵ از ۵</text>
+<text x="570" y="620" fill="#e74c3c" font-size="16" font-weight="700" text-anchor="middle" >سطح ۱ (صلاحیت‌سنجی): ۱ از ۵</text>
+<text x="570" y="665" fill="rgba(255,255,255,0.6)" font-size="14.5" font-weight="400" text-anchor="middle" >میانگینِ ساده: نمره‌ی نسبتاً بالا</text>
+<text x="570" y="700" fill="#d4af37" font-size="14.5" font-weight="700" text-anchor="middle" >مدل FTIEQM: نمره‌ی نهایی به‌شدت جریمه می‌شود</text>
+<rect x="990" y="500" width="720" height="260" rx="16" class="glass" filter="url(#sh)"/>
+<text x="1350" y="545" fill="#00b4d8" font-size="17" font-weight="800" text-anchor="middle" >راه‌حلِ مدل</text>
+<text x="1350" y="590" fill="rgba(255,255,255,0.82)" font-size="15" font-weight="400" text-anchor="middle" >ترکیبِ میانگینِ وزنیِ پنج سطح با یک</text>
+<text x="1350" y="616" fill="rgba(255,255,255,0.82)" font-size="15" font-weight="400" text-anchor="middle" >«ضریبِ تنگنا» (bottleneck factor) که</text>
+<text x="1350" y="642" fill="rgba(255,255,255,0.82)" font-size="15" font-weight="400" text-anchor="middle" >بر اساسِ ضعیف‌ترین سطح، نمره‌ی نهایی</text>
+<text x="1350" y="668" fill="rgba(255,255,255,0.82)" font-size="15" font-weight="400" text-anchor="middle" >را جریمه می‌کند</text>
+<text x="960" y="850" fill="#d4af37" font-size="17" font-weight="600" text-anchor="middle" >به همین دلیل، مدلِ این کتاب (FTIEQM) دو مؤلفه را ترکیب می‌کند — نک. اسلایدِ بعد</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۳، بخش «فرمول تجمیع»</text>
+</svg>

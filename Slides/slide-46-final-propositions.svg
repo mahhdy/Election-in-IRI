@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">پاسخِ نهاییِ کتاب: پنج گزاره</text>
+<text x="960.0" y="74" class="subtitle">جمع‌بندیِ نهایی پس از عبور از هشت فصل</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 46 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۸: نتیجه‌گیری</text>
+<rect x="200" y="165" width="1520" height="148" rx="14" class="glass2" filter="url(#sh)"/>
+<circle cx="255" cy="239" r="26" fill="#d4af37"/>
+<text x="255" y="247" fill="#0a0e27" font-size="22" font-weight="900" text-anchor="middle" >۱</text>
+<text x="960" y="220" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >نهادِ انتخابات هرگز به‌طورِ کامل و یکنواخت «صرفاً نمایشی» نبوده است؛ دستِ‌کم</text>
+<text x="960" y="245" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >در دوره‌ی اصلاحات به آستانه‌ی رقابتِ نهادیِ راستین نزدیک شده</text>
+<rect x="200" y="333" width="1520" height="148" rx="14" class="glass2" filter="url(#sh)"/>
+<circle cx="255" cy="407" r="26" fill="#d4af37"/>
+<text x="255" y="415" fill="#0a0e27" font-size="22" font-weight="900" text-anchor="middle" >۲</text>
+<text x="960" y="388" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >همین نهاد، هرگز به‌طورِ کامل و پایدار به دموکراسیِ رقابتیِ تثبیت‌شده نیز بدل</text>
+<text x="960" y="413" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >نشده؛ حتی در اوجِ خود، محدودیت‌های ساختاریِ نظارتِ استصوابی هرگز برچیده نشد</text>
+<rect x="200" y="501" width="1520" height="148" rx="14" class="glass2" filter="url(#sh)"/>
+<circle cx="255" cy="575" r="26" fill="#d4af37"/>
+<text x="255" y="583" fill="#0a0e27" font-size="22" font-weight="900" text-anchor="middle" >۳</text>
+<text x="960" y="556" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >آنچه رخ داده، نوسانی مستمر و وابسته به زمینه میانِ دو قطب بوده است</text>
+<rect x="200" y="669" width="1520" height="148" rx="14" class="glass2" filter="url(#sh)"/>
+<circle cx="255" cy="743" r="26" fill="#d4af37"/>
+<text x="255" y="751" fill="#0a0e27" font-size="22" font-weight="900" text-anchor="middle" >۴</text>
+<text x="960" y="724" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >روندِ اخیر (از ۱۴۰۰ به بعد) نشان‌دهنده‌ی حرکت به سمتِ قطبِ انقباضیِ این نوسان</text>
+<text x="960" y="749" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >است</text>
+<rect x="200" y="837" width="1520" height="148" rx="14" class="glass2" filter="url(#sh)"/>
+<circle cx="255" cy="911" r="26" fill="#d4af37"/>
+<text x="255" y="919" fill="#0a0e27" font-size="22" font-weight="900" text-anchor="middle" >۵</text>
+<text x="960" y="892" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >کاهشِ مستمرِ مشارکتِ رسمی و افزایشِ رأیِ سفید/باطل را می‌توان نوعی «همه‌پرسیِ</text>
+<text x="960" y="917" fill="rgba(255,255,255,0.88)" font-size="15" font-weight="400" text-anchor="middle" >خاموش» جامعه دربارهِ کفایتِ چارچوبِ کنونیِ مشارکت تفسیر کرد</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۸، جعبه‌ی «پاسخ نهایی کتاب»</text>
+</svg>

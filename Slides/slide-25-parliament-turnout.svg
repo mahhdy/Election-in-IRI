@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">روندِ مشارکتِ رسمی در انتخاباتِ مجلسِ شورای اسلامی</text>
+<text x="960.0" y="74" class="subtitle">۱۲ دوره، ۱۳۵۹ تا ۱۴۰۲</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 25 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۵: تاریخ انتخابات</text>
+<line x1="140" y1="710" x2="1800" y2="710" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+<rect x="173.2" y="429.2" width="71.9" height="280.8" rx="4" fill="#00b4d8"/>
+<text x="209.16666666666666" y="421.2" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۵۲٪</text>
+<text x="209.16666666666666" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >اول</text>
+<rect x="311.5" y="364.4" width="71.9" height="345.6" rx="4" fill="#00b4d8"/>
+<text x="347.5" y="356.4" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۶۴٪</text>
+<text x="347.5" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >دوم</text>
+<rect x="449.9" y="380.6" width="71.9" height="329.4" rx="4" fill="#00b4d8"/>
+<text x="485.83333333333337" y="372.6" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۶۱٪</text>
+<text x="485.83333333333337" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >سوم</text>
+<rect x="588.2" y="402.2" width="71.9" height="307.8" rx="4" fill="#00b4d8"/>
+<text x="624.1666666666667" y="394.20000000000005" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۵۷٪</text>
+<text x="624.1666666666667" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >چهارم</text>
+<rect x="726.5" y="326.6" width="71.9" height="383.4" rx="4" fill="#00b4d8"/>
+<text x="762.5000000000001" y="318.6" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۷۱٪</text>
+<text x="762.5000000000001" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >پنجم</text>
+<rect x="864.9" y="348.2" width="71.9" height="361.8" rx="4" fill="#00b4d8"/>
+<text x="900.8333333333335" y="340.2" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۶۷٪</text>
+<text x="900.8333333333335" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >ششم</text>
+<rect x="1003.2" y="434.6" width="71.9" height="275.4" rx="4" fill="#00b4d8"/>
+<text x="1039.1666666666667" y="426.6" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۵۱٪</text>
+<text x="1039.1666666666667" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >هفتم</text>
+<rect x="1141.5" y="402.2" width="71.9" height="307.8" rx="4" fill="#00b4d8"/>
+<text x="1177.5000000000002" y="394.20000000000005" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۵۷٪</text>
+<text x="1177.5000000000002" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >هشتم</text>
+<rect x="1279.9" y="364.4" width="71.9" height="345.6" rx="4" fill="#00b4d8"/>
+<text x="1315.8333333333335" y="356.4" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۶۴٪</text>
+<text x="1315.8333333333335" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >نهم</text>
+<rect x="1418.2" y="375.2" width="71.9" height="334.8" rx="4" fill="#00b4d8"/>
+<text x="1454.1666666666667" y="367.2" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۶۲٪</text>
+<text x="1454.1666666666667" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >دهم</text>
+<rect x="1556.5" y="483.2" width="71.9" height="226.8" rx="4" fill="#00b4d8"/>
+<text x="1592.5000000000002" y="475.20000000000005" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۴۲٪</text>
+<text x="1592.5000000000002" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >یازدهم</text>
+<rect x="1694.9" y="488.6" width="71.9" height="221.4" rx="4" fill="#00b4d8"/>
+<text x="1730.8333333333335" y="480.6" fill="#00b4d8" font-size="14" font-weight="900" text-anchor="middle" >۴۱٪</text>
+<text x="1730.8333333333335" y="730" fill="rgba(255,255,255,0.6)" font-size="13.5" font-weight="400" text-anchor="middle" >دوازدهم</text>
+<rect x="700" y="130" width="260" height="34" rx="17.0" fill="#2ecc71" opacity="0.15" stroke="#2ecc71" stroke-width="1"/>
+<text x="830.0" y="151.55" fill="#2ecc71" font-size="13" font-weight="700" text-anchor="middle" >اوج: دوره‌ی پنجم — ۱۳۷۵ (۷۱٪)</text>
+<rect x="1280" y="800" width="300" height="34" rx="17.0" fill="#e74c3c" opacity="0.15" stroke="#e74c3c" stroke-width="1"/>
+<text x="1430.0" y="821.55" fill="#e74c3c" font-size="13" font-weight="700" text-anchor="middle" >حضیض: یازدهم و دوازدهم (۴۲٪/۴۱٪)</text>
+<rect x="210" y="850" width="1500" height="170" rx="14" class="glass" filter="url(#sh)"/>
+<text x="960" y="895" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >مجلسِ یازدهم (۱۳۹۸): پایین‌ترین مشارکتِ رسمیِ مجلس تا آن زمان — کمی پس از</text>
+<text x="960" y="916" fill="rgba(255,255,255,0.85)" font-size="15" font-weight="400" text-anchor="middle" >اعتراضاتِ آبانِ ۱۳۹۸ و ردِ صلاحیتِ گسترده</text>
+<text x="960" y="975" fill="rgba(255,255,255,0.55)" font-size="13.5" font-weight="400" text-anchor="middle" >مجلسِ دوازدهم (۱۴۰۲): کمتر از دو سال پس از اعتراضاتِ سراسریِ ۱۴۰۱ («ژینا/مهسا امینی») — پایین‌ترین سطحِ تاریخی</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۵، جدول «ادوار مجلس شورای اسلامی»</text>
+</svg>

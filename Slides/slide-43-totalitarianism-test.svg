@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<text x="960.0" y="46" class="title">آیا جمهوری اسلامی حاکمیتی تمامیت‌خواه است؟</text>
+<text x="960.0" y="74" class="subtitle">سنجش بر پایه‌ی سه معیارِ کلاسیکِ لینتس</text>
+<line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
+<text x="60" y="40" class="foot">SLIDE 43 / 51</text>
+<text x="1860" y="40" class="foot" text-anchor="end">فصل ۸: نتیجه‌گیری</text>
+<rect x="160" y="175" width="1600" height="210" rx="14" class="glass2" filter="url(#sh)"/>
+<rect x="160" y="175" width="8" height="210" fill="#d4af37"/>
+<text x="220" y="220" fill="#d4af37" font-size="19" font-weight="800" text-anchor="start" >کثرت‌گراییِ نهادی</text>
+<text x="1000" y="220" fill="rgba(255,255,255,0.8)" font-size="14.5" font-weight="400" text-anchor="middle" >برخلافِ تمامیت‌خواهیِ کلاسیک، ج.ا.ایران فاقدِ حزبِ واحد است؛ جناح‌های متعدد—با</text>
+<text x="1000" y="243" fill="rgba(255,255,255,0.8)" font-size="14.5" font-weight="400" text-anchor="middle" >محدودیت‌های جدیِ صلاحیت‌سنجی—رقابت می‌کنند</text>
+<text x="220" y="350" fill="#d4af37" font-size="13.5" font-weight="400" text-anchor="start" >◈ کثرت‌گراییِ محدود اما واقعی (نه صفر)</text>
+<rect x="160" y="410" width="1600" height="210" rx="14" class="glass2" filter="url(#sh)"/>
+<rect x="160" y="410" width="8" height="210" fill="#00b4d8"/>
+<text x="220" y="455" fill="#00b4d8" font-size="19" font-weight="800" text-anchor="start" >ایدئولوژیِ فراگیر</text>
+<text x="1000" y="455" fill="rgba(255,255,255,0.8)" font-size="14.5" font-weight="400" text-anchor="middle" >نظام بر ایدئولوژیِ ولایتِ فقیه بنا شده، اما فاقدِ کنترلِ انحصاریِ کامل بر</text>
+<text x="1000" y="478" fill="rgba(255,255,255,0.8)" font-size="14.5" font-weight="400" text-anchor="middle" >تمامِ تولیدِ فرهنگی-اجتماعی است</text>
+<text x="220" y="585" fill="#d4af37" font-size="13.5" font-weight="400" text-anchor="start" >◈ فضاهای نسبتاً مستقل با وجودِ فشار تداوم دارند</text>
+<rect x="160" y="645" width="1600" height="210" rx="14" class="glass2" filter="url(#sh)"/>
+<rect x="160" y="645" width="8" height="210" fill="#e74c3c"/>
+<text x="220" y="690" fill="#e74c3c" font-size="19" font-weight="800" text-anchor="start" >بسیجِ توده‌ای</text>
+<text x="1000" y="690" fill="rgba(255,255,255,0.8)" font-size="14.5" font-weight="400" text-anchor="middle" >بسیج (سپاه و سازمانِ بسیج) نقشِ قابل‌توجهی دارد، اما فراگیر و اجباریِ کاملِ</text>
+<text x="1000" y="713" fill="rgba(255,255,255,0.8)" font-size="14.5" font-weight="400" text-anchor="middle" >تمامِ جمعیت نیست</text>
+<text x="220" y="820" fill="#d4af37" font-size="13.5" font-weight="400" text-anchor="start" >◈ متفاوت از نمونه‌های کلاسیک (نازی آلمان، شوروی استالینی)</text>
+<text x="960" y="910" fill="#d4af37" font-size="17" font-weight="800" text-anchor="middle" >نتیجه: نه «تمامیت‌خواهیِ کلاسیک»، بلکه «اقتدارگراییِ دینی-انتخاباتی» یا «رژیمِ پسا-تمامیت‌خواه» (لینتس)</text>
+<text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: فصل ۸؛ Linz 2000; Arendt 1951; Buchta 2000; Arjomand 2009; Ansari 2006</text>
+</svg>

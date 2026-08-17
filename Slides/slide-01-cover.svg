@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+    .bg { fill: url(#bgGrad); }
+    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
+    .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
+    .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
+    .foot { fill: rgba(255,255,255,0.25); font-size: 12px; }
+  </style>
+  <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" style="stop-color:#0a0e27"/>
+    <stop offset="50%" style="stop-color:#0d1333"/>
+    <stop offset="100%" style="stop-color:#1a0a1e"/>
+  </linearGradient>
+  <linearGradient id="goldFill" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#f5d78e"/>
+    <stop offset="100%" stop-color="#d4af37"/>
+  </linearGradient>
+  <radialGradient id="glowGold" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#d4af37;stop-opacity:0.22"/>
+    <stop offset="100%" style="stop-color:#d4af37;stop-opacity:0"/>
+  </radialGradient>
+  <radialGradient id="glowRed" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" style="stop-color:#e74c3c;stop-opacity:0.25"/>
+    <stop offset="100%" style="stop-color:#e74c3c;stop-opacity:0"/>
+  </radialGradient>
+  <filter id="sh"><feDropShadow dx="0" dy="4" stdDeviation="9" flood-color="#000" flood-opacity="0.38"/></filter>
+  <filter id="blur2"><feGaussianBlur stdDeviation="70"/></filter>
+  <marker id="arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+    <path d="M0,0 L8,3 L0,6 Z" fill="#d4af37"/>
+  </marker>
+</defs>
+<rect class="bg" width="1920" height="1080"/>
+<ellipse cx="537.6" cy="194.4" rx="422.4" ry="237.6" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1574.3999999999999" cy="918.0" rx="384.0" ry="216.0" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.5"/>
+<ellipse cx="960" cy="430" rx="620" ry="380" fill="url(#glowGold)" filter="url(#blur2)"/>
+<ellipse cx="1450" cy="850" rx="380" ry="260" fill="url(#glowRed)" filter="url(#blur2)" opacity="0.6"/>
+<text x="960" y="60" fill="#d4af37" font-size="20" font-weight="500" text-anchor="middle" >پژوهشی آکادمیک در باب مشارکت، عاملیت، و ساختار قدرت</text>
+<text x="960" y="210" fill="#ffffff" font-size="92" font-weight="900" text-anchor="middle" >نهاد انتخابات</text>
+<text x="960" y="300" fill="#d4af37" font-size="64" font-weight="900" text-anchor="middle" >در جمهوری اسلامی ایران</text>
+<line x1="560" y1="335" x2="1360" y2="335" stroke="#d4af37" stroke-width="1" opacity="0.3"/>
+<text x="960" y="380" fill="rgba(255,255,255,0.85)" font-size="27" font-weight="400" text-anchor="middle" >از مشروعیت‌بخشیِ نمایشی تا میدانِ کشمکشِ واقعی؟</text>
+<text x="960" y="418" fill="rgba(255,255,255,0.55)" font-size="18" font-weight="400" text-anchor="middle" >تحلیلی نهادی، تاریخی، و تطبیقی از ۱۳۵۸ تا ۱۴۰۳ — با مدل اختصاصیِ ارزیابی کیفیت نهادی FTIEQM</text>
+<rect x="110" y="760" width="410" height="190" rx="16" class="glass" filter="url(#sh)"/>
+<text x="315.0" y="825" fill="#d4af37" font-size="40" font-weight="900" text-anchor="middle" >۱۴ دوره</text>
+<text x="315.0" y="862" fill="rgba(255,255,255,0.75)" font-size="15.5" font-weight="400" text-anchor="middle" >انتخابات ریاست‌جمهوری بررسی‌شده</text>
+<text x="315.0" y="890" fill="rgba(255,255,255,0.4)" font-size="13" font-weight="400" text-anchor="middle" >۱۳۵۸ تا ۱۴۰۳</text>
+<rect x="550" y="760" width="410" height="190" rx="16" class="glass" filter="url(#sh)"/>
+<text x="755.0" y="825" fill="#e74c3c" font-size="40" font-weight="900" text-anchor="middle" >۸۰٪ → ۴۰٪</text>
+<text x="755.0" y="862" fill="rgba(255,255,255,0.75)" font-size="15.5" font-weight="400" text-anchor="middle" >روند مشارکت رسمی از اوج تا حضیض</text>
+<text x="755.0" y="890" fill="rgba(255,255,255,0.4)" font-size="13" font-weight="400" text-anchor="middle" >۱۳۷۶ در برابر ۱۴۰۳</text>
+<rect x="990" y="760" width="410" height="190" rx="16" class="glass" filter="url(#sh)"/>
+<text x="1195.0" y="825" fill="#00b4d8" font-size="40" font-weight="900" text-anchor="middle" >۵ سطح، ۲۰ شاخص</text>
+<text x="1195.0" y="862" fill="rgba(255,255,255,0.75)" font-size="15.5" font-weight="400" text-anchor="middle" >مدل اختصاصی ارزیابی نهادی</text>
+<text x="1195.0" y="890" fill="rgba(255,255,255,0.4)" font-size="13" font-weight="400" text-anchor="middle" >FTIEQM</text>
+<rect x="1430" y="760" width="410" height="190" rx="16" class="glass" filter="url(#sh)"/>
+<text x="1635.0" y="825" fill="#2ecc71" font-size="40" font-weight="900" text-anchor="middle" >۷ دوره تاریخی</text>
+<text x="1635.0" y="862" fill="rgba(255,255,255,0.75)" font-size="15.5" font-weight="400" text-anchor="middle" >دوره‌شناسیِ منسجم کتاب</text>
+<text x="1635.0" y="890" fill="rgba(255,255,255,0.4)" font-size="13" font-weight="400" text-anchor="middle" >انقلابی تا تحکیم/انسداد</text>
+<text x="60" y="40" fill="rgba(255,255,255,0.3)" font-size="13" font-weight="400" text-anchor="middle" >SLIDE 01 / 51</text>
+<text x="1860" y="40" fill="rgba(255,255,255,0.3)" font-size="13" font-weight="400" text-anchor="end" >کتاب کامل • ۸ فصل • ۶ پیوست • مدل FTIEQM</text>
+<text x="960" y="1010" fill="#d4af37" font-size="17" font-weight="700" text-anchor="middle" >نویسنده: مهدی سالم</text>
+<text x="960" y="1035" fill="rgba(255,255,255,0.28)" font-size="12" font-weight="400" text-anchor="middle" >تمام داده‌های مشارکت: آمار رسمی وزارت کشور جمهوری اسلامی ایران؛ تحلیل و نمره‌دهی: تفسیر مؤلف بر پایه‌ی مدل FTIEQM</text>
+</svg>
