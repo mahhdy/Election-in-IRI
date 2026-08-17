@@ -16,9 +16,22 @@ ORANGE = "#ff9800"
 BLUE = "#00b4d8"
 GRAY = "#8b8b8b"
 WHITE = "#ffffff"
+INDIGO = "#7986cb"
+CYAN = "#4dd0e1"
+AMBER = "#ffb300"
+SOFTGREEN = "#66bb6a"
 
 W, H = 1920, 1080
 IW, IH = 1080, 1080  # instagram square canvas
+
+# ------------------------------------------------------ برچسبِ نوعِ محتوای اسلاید
+CAT_INFO = {
+    "نظری": (INDIGO, "نظری"),
+    "تطبیقی": (CYAN, "مقایسه‌ای/تطبیقی"),
+    "تاریخی": (AMBER, "تاریخی"),
+    "ایران": (SOFTGREEN, "مربوط به ایران"),
+}
+CAT_ORDER = ["نظری", "تطبیقی", "تاریخی", "ایران"]
 
 
 def esc(s):
@@ -45,8 +58,8 @@ COMMON_DEFS = """
     @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
     * { font-family: 'Vazirmatn', sans-serif; }
     .bg { fill: url(#bgGrad); }
-    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
-    .subtitle { fill: %(GOLD)s; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .title { fill: #fff; font-size: 37px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: %(GOLD)s; font-size: 17px; font-weight: 400; text-anchor: middle; }
     .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
     .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
     .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
@@ -102,6 +115,36 @@ def header(title, subtitle, slide_no, total, chapter_label, w=W):
     out += f'<line x1="{w*0.16}" y1="90" x2="{w*0.84}" y2="90" stroke="{GOLD}" stroke-width="1" opacity="0.35"/>\n'
     out += f'<text x="60" y="40" class="foot">SLIDE {slide_no:02d} / {total}</text>\n'
     out += f'<text x="{w-60}" y="40" class="foot" text-anchor="end">{esc(chapter_label)}</text>\n'
+    return out
+
+
+def category_badges(cats, w=W):
+    """برچسبِ نوعِ محتوای اسلاید (نظری/تطبیقی/تاریخی/ایران) — چیدمانِ افقیِ کوچک، گوشهٔ بالا-راست، زیرِ برچسبِ فصل."""
+    out = ""
+    x = w - 60
+    y = 58
+    for cat in cats:
+        color, label = CAT_INFO[cat]
+        tw = 18 + len(label) * 10.5
+        x -= tw
+        out += f'<rect x="{x:.1f}" y="{y}" width="{tw:.1f}" height="24" rx="12" fill="{color}" opacity="0.18" stroke="{color}" stroke-width="1.2"/>\n'
+        out += text(x + tw / 2, y + 17, label, size=11.5, color=color, weight=700)
+        x -= 10
+    return out
+
+
+def category_legend(w=W, h=H):
+    """نقشهٔ راهنمای کوچکِ برچسب‌های چهارگانه، در گوشهٔ پایین-چپ (فوتر)."""
+    x = 60
+    y = h - 24
+    out = text(x, y + 5, "راهنما:", size=10.5, color="rgba(255,255,255,0.35)", anchor="start")
+    x += 62
+    for cat in CAT_ORDER:
+        color, label = CAT_INFO[cat]
+        out += f'<circle cx="{x}" cy="{y}" r="5" fill="{color}"/>\n'
+        x += 11
+        out += text(x, y + 4, cat, size=10.5, color="rgba(255,255,255,0.4)", anchor="start")
+        x += len(cat) * 9 + 16
     return out
 
 
@@ -197,6 +240,59 @@ def line_chart(x, y, w, h, categories, values, max_value=5, min_value=0, color=G
         out += f'<circle cx="{px:.1f}" cy="{py:.1f}" r="7" fill="{color}" stroke="{pc}" stroke-width="2"/>\n'
         out += text(px, py - 16, fa_num(val_fmt.format(values[i])), size=13, color=color, weight=900)
         out += text(px, y + h + 22, str(categories[i]), size=cat_size, color="rgba(255,255,255,0.6)")
+    return out
+
+
+import math as _math
+
+
+def radar_chart(cx, cy, radius, axis_labels, series, max_value=5, min_value=0,
+                 label_size=14, axis_color="rgba(255,255,255,0.18)", ring_count=4):
+    """
+    نمودار راداری (عنکبوتی) چندمحوره برای مقایسهٔ چند مقطع/دوره بر چند شاخص هم‌زمان.
+    axis_labels: فهرست برچسب هر محور (مثلاً L1..L5)
+    series: فهرستی از (نام, [مقادیر هم‌ردیفِ axis_labels], رنگ, ضخامتِ‌خط, کدرشدگی)
+    """
+    n = len(axis_labels)
+    out = ""
+
+    def point_at(i, val):
+        ang = -_math.pi / 2 + i * (2 * _math.pi / n)
+        r = (val - min_value) / (max_value - min_value) * radius
+        return cx + r * _math.cos(ang), cy + r * _math.sin(ang)
+
+    # حلقه‌های پس‌زمینه (شبکه‌ی مرجع)
+    for ring in range(1, ring_count + 1):
+        rv = min_value + (max_value - min_value) * ring / ring_count
+        pts = [point_at(i, rv) for i in range(n)]
+        path = "M " + " L ".join(f"{px:.1f},{py:.1f}" for px, py in pts) + " Z"
+        out += f'<path d="{path}" fill="none" stroke="{axis_color}" stroke-width="1"/>\n'
+
+    # محورها + برچسب‌ها
+    for i, lab in enumerate(axis_labels):
+        px, py = point_at(i, max_value)
+        out += f'<line x1="{cx}" y1="{cy}" x2="{px:.1f}" y2="{py:.1f}" stroke="{axis_color}" stroke-width="1"/>\n'
+        lx, ly = point_at(i, max_value * 1.16)
+        out += text(lx, ly + 6, lab, size=label_size, color="rgba(255,255,255,0.75)", weight=700)
+
+    # سری‌های داده (چندضلعی‌های رنگی)
+    for name, values, color, lw, fill_op in series:
+        pts = [point_at(i, v) for i, v in enumerate(values)]
+        path = "M " + " L ".join(f"{px:.1f},{py:.1f}" for px, py in pts) + " Z"
+        out += f'<path d="{path}" fill="{color}" fill-opacity="{fill_op}" stroke="{color}" stroke-width="{lw}"/>\n'
+        for px, py in pts:
+            out += f'<circle cx="{px:.1f}" cy="{py:.1f}" r="3.5" fill="{color}"/>\n'
+    return out
+
+
+def radar_legend(x, y, series, item_w=230, size=14):
+    """راهنمای رنگ‌های نمودارِ راداری، در قالب یک ردیفِ افقی از خط‌رنگ + نام."""
+    out = ""
+    cx = x
+    for name, _, color, lw, _ in series:
+        out += f'<line x1="{cx}" y1="{y}" x2="{cx+30}" y2="{y}" stroke="{color}" stroke-width="4"/>\n'
+        out += text(cx + 40, y + 5, name, size=size, color=color, weight=700, anchor="start")
+        cx += item_w
     return out
 
 

@@ -4,8 +4,8 @@
     @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;900&amp;display=swap');
     * { font-family: 'Vazirmatn', sans-serif; }
     .bg { fill: url(#bgGrad); }
-    .title { fill: #fff; font-size: 34px; font-weight: 900; text-anchor: middle; }
-    .subtitle { fill: #d4af37; font-size: 16px; font-weight: 400; text-anchor: middle; }
+    .title { fill: #fff; font-size: 37px; font-weight: 900; text-anchor: middle; }
+    .subtitle { fill: #d4af37; font-size: 17px; font-weight: 400; text-anchor: middle; }
     .glass { fill: rgba(255,255,255,0.04); stroke: rgba(255,255,255,0.09); stroke-width: 1; }
     .glass2 { fill: rgba(255,255,255,0.06); stroke: rgba(212,175,55,0.18); stroke-width: 1.3; }
     .dim { fill: rgba(255,255,255,0.45); font-size: 13px; }
@@ -40,8 +40,10 @@
 <text x="960.0" y="46" class="title">کتاب کامل را بخوانید</text>
 <text x="960.0" y="74" class="subtitle">یک مرجعِ تحلیلیِ جامع برای فهمِ نهادِ انتخابات در جمهوری اسلامی ایران</text>
 <line x1="307.2" y1="90" x2="1612.8" y2="90" stroke="#d4af37" stroke-width="1" opacity="0.35"/>
-<text x="60" y="40" class="foot">SLIDE 51 / 51</text>
+<text x="60" y="40" class="foot">SLIDE 52 / 52</text>
 <text x="1860" y="40" class="foot" text-anchor="end">جمع‌بندی</text>
+<rect x="1800.0" y="58" width="60.0" height="24" rx="12" fill="#7986cb" opacity="0.18" stroke="#7986cb" stroke-width="1.2"/>
+<text x="1830.0" y="75" fill="#7986cb" font-size="11.5" font-weight="700" text-anchor="middle" >نظری</text>
 <ellipse cx="960" cy="500" rx="700" ry="420" fill="url(#glowGold)" filter="url(#blur2)"/>
 <text x="960" y="160" fill="#ffffff" font-size="34" font-weight="900" text-anchor="middle" >نهادِ انتخابات در جمهوری اسلامی ایران</text>
 <text x="960" y="200" fill="#d4af37" font-size="18" font-weight="400" text-anchor="middle" >یک تحلیلِ کاملِ نهادی، تاریخی، و تطبیقی</text>
@@ -52,7 +54,7 @@
 <text x="960.0" y="390" fill="#00b4d8" font-size="46" font-weight="900" text-anchor="middle" >۶</text>
 <text x="960.0" y="435" fill="rgba(255,255,255,0.75)" font-size="15" font-weight="400" text-anchor="middle" >پیوستِ تخصصی</text>
 <rect x="1230" y="280" width="480" height="220" rx="16" class="glass" filter="url(#sh)"/>
-<text x="1470.0" y="390" fill="#e74c3c" font-size="46" font-weight="900" text-anchor="middle" >۵۱+</text>
+<text x="1470.0" y="390" fill="#e74c3c" font-size="46" font-weight="900" text-anchor="middle" >۵۲+</text>
 <text x="1470.0" y="435" fill="rgba(255,255,255,0.75)" font-size="15" font-weight="400" text-anchor="middle" >نمودار و جدولِ مستند</text>
 <rect x="210" y="530" width="480" height="220" rx="16" class="glass" filter="url(#sh)"/>
 <text x="450.0" y="640" fill="#2ecc71" font-size="46" font-weight="900" text-anchor="middle" >۴۶</text>
@@ -68,4 +70,13 @@
 <text x="960" y="895" fill="rgba(255,255,255,0.6)" font-size="15" font-weight="400" text-anchor="middle" >خلاصه‌ی تحلیلیِ ۲۰ صفحه‌ای نیز به‌عنوانِ مقاله‌ی مستقل در ابتدای کتاب گنجانده شده است</text>
 <text x="960" y="940" fill="#d4af37" font-size="19" font-weight="800" text-anchor="middle" >نویسنده: مهدی سالم</text>
 <text x="960.0" y="1065" class="foot" text-anchor="middle">منبع: نهاد انتخابات در جمهوری اسلامی ایران — مهدی سالم</text>
+<text x="60" y="1061" fill="rgba(255,255,255,0.35)" font-size="10.5" font-weight="400" text-anchor="start" >راهنما:</text>
+<circle cx="122" cy="1056" r="5" fill="#7986cb"/>
+<text x="133" y="1060" fill="rgba(255,255,255,0.4)" font-size="10.5" font-weight="400" text-anchor="start" >نظری</text>
+<circle cx="185" cy="1056" r="5" fill="#4dd0e1"/>
+<text x="196" y="1060" fill="rgba(255,255,255,0.4)" font-size="10.5" font-weight="400" text-anchor="start" >تطبیقی</text>
+<circle cx="266" cy="1056" r="5" fill="#ffb300"/>
+<text x="277" y="1060" fill="rgba(255,255,255,0.4)" font-size="10.5" font-weight="400" text-anchor="start" >تاریخی</text>
+<circle cx="347" cy="1056" r="5" fill="#66bb6a"/>
+<text x="358" y="1060" fill="rgba(255,255,255,0.4)" font-size="10.5" font-weight="400" text-anchor="start" >ایران</text>
 </svg>

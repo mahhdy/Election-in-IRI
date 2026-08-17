@@ -94,6 +94,45 @@ def s41():
                 chapter="فصل ۸: نتیجه‌گیری", body=body, source="فصل ۸، جدول «نمره‌دهی تفسیری هفت دوره بر اساس مدل FTIEQM»")
 
 
+def s41b():
+    """نمودارهای رادار کوچک: نیم‌رخِ هر دوره بر پنج محورِ مدل FTIEQM (L۱ تا L۵)."""
+    periods = [
+        ("انقلابی", [2, 3, 3, 2, 2], GOLD),
+        ("جنگ", [2, 1, 3, 2, 2], RED),
+        ("سازندگی", [3, 2, 3, 3, 3], GOLD),
+        ("اصلاحات", [3, 4, 4, 3, 3], GREEN),
+        ("بازگشتِ محافظه‌کاری", [2, 2, 2, 2, 2], ORANGE),
+        ("میانه‌روی", [2, 2, 3, 3, 2], GOLD),
+        ("تحکیم/انسداد", [1, 1, 3, 2, 1], RED),
+    ]
+    axis_labels = ["L۱", "L۲", "L۳", "L۴", "L۵"]
+    body = ""
+    cell_w, cell_h = 430, 400
+    cols = 4
+    x0, y0 = 120, 145
+    for idx, (name, vals, color) in enumerate(periods):
+        r, c = divmod(idx, cols)
+        cx0 = x0 + c * cell_w + cell_w / 2
+        cy0 = y0 + r * cell_h + cell_h / 2 - 10
+        body += glass_card(x0 + c*cell_w + 15, y0 + r*cell_h, cell_w - 30, cell_h - 25, rx=14, cls="glass2")
+        body += text(cx0, y0 + r*cell_h + 32, name, size=17, color=color, weight=800)
+        body += radar_chart(cx0, cy0 + 25, 118, axis_labels, [(name, vals, color, 2.5, 0.28)],
+                             max_value=5, min_value=0, label_size=13, ring_count=4)
+    # سلول هشتم: راهنمای نمره و شرح
+    r8, c8 = divmod(7, cols)
+    bx, by = x0 + c8*cell_w + 15, y0 + r8*cell_h
+    body += glass_card(bx, by, cell_w - 30, cell_h - 25, rx=14, cls="glass")
+    body += text(bx + (cell_w-30)/2, by + 40, "راهنمای محورها", size=16, color=GOLD, weight=800)
+    axis_desc = ["L۱ پیشا-انتخاباتی", "L۲ رقابتی-رسانه‌ای", "L۳ فرایند رأی‌گیری", "L۴ پسا-انتخاباتی", "L۵ فرا-نهادی"]
+    yy = by + 80
+    for d in axis_desc:
+        body += text(bx + (cell_w-30)/2, yy, d, size=13.5, color="rgba(255,255,255,0.75)")
+        yy += 32
+    body += text(bx + (cell_w-30)/2, yy+15, "مقیاس هر محور: ۱ تا ۵", size=12.5, color="rgba(255,255,255,0.5)")
+    return dict(title="نیم‌رخِ راداریِ هفت دوره بر پنج محورِ مدلِ FTIEQM", subtitle="مقایسهٔ هم‌زمانِ همهٔ شاخص‌ها برای هر دوره؛ هرچه چندضلعی بزرگ‌تر، کیفیتِ نهادی بالاتر",
+                chapter="فصل ۸: نتیجه‌گیری", body=body, source="محاسبه‌شده از جدول «نمره‌دهی تفسیری هفت دوره» (فصل ۸)")
+
+
 def s42():
     cats = ["انقلابی", "جنگ", "سازندگی", "اصلاحات", "محافظه‌کاری", "میانه‌روی", "انسداد"]
     vals = [1.96, 1.30, 2.33, 3.35, 1.67, 1.96, 1.00]

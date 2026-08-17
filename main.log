@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.1) (preloaded format=xelatex 2026.3.3)  15 AUG 2026 15:52
+This is XeTeX, Version 3.141592653-2.6-0.999998 (MiKTeX 26.1) (preloaded format=xelatex 2026.3.3)  16 AUG 2026 20:18
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -3921,9 +3921,6 @@ Underfull \hbox (badness 1005) in paragraph at lines 153--153
  []
 
 
-Underfull \vbox (badness 10000) has occurred while \output is active []
-
-
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4414,18 +4411,11 @@ Package microtype Info: Character `\textquestiondown ' is missing
 [2
 
 ]
-Overfull \hbox (9.22437pt too wide) in paragraph at lines 14--15
+Overfull \hbox (9.22437pt too wide) in paragraph at lines 16--17
 []\TU/ParsiMatn(0)/m/n/10.95 رأی‌دهندگان؛ (ب) سطح \TU/ParsiMatn(0)/b/n/10.95 نه
 ادی-حقوقی\TU/ParsiMatn(0)/m/n/10.95 ، ناظر بر قواعد و ترتیبات اداری-اجرایی؛ و (
 ج) سطح \TU/ParsiMatn(0)/b/n/10.95 اجرا-نظارت-گزارش‌دهی\TU/ParsiMatn(0)/m/n/10.9
 5 ،[]
- []
-
-
-Overfull \hbox (5.06412pt too wide) in paragraph at lines 25--26
-[][]\TU/ParsiMatn(0)/b/n/10.95 اطلاع از دلایل له و علیه هر گزینه. \TU/ParsiMatn
-(0)/m/n/10.95 فراتر از آگاهی از وجود گزینه‌ها، رأی‌دهندهٔ آرمانی باید به استدلا
-ل‌های[]
  []
 
 
@@ -4442,6 +4432,13 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-8.69669pt}.
 
 [3]
+Overfull \hbox (5.06412pt too wide) in paragraph at lines 27--28
+[][]\TU/ParsiMatn(0)/b/n/10.95 اطلاع از دلایل له و علیه هر گزینه. \TU/ParsiMatn
+(0)/m/n/10.95 فراتر از آگاهی از وجود گزینه‌ها، رأی‌دهندهٔ آرمانی باید به استدلا
+ل‌های[]
+ []
+
+
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4456,7 +4453,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 
 [4]
 LaTeX Font Info:    Font shape `TU/ParsiMatn(0)/m/it' will be
-(Font)              scaled to size 8.0pt on input line 53.
+(Font)              scaled to size 8.0pt on input line 55.
 Package microtype Info: Character `\AE ' is missing
 (microtype)             in font `\TU/ParsiMatn(0)/m/it/8'.
 (microtype)             Ignoring protrusion settings for this character.
@@ -4473,7 +4470,10 @@ Package microtype Info: Character `\textquestiondown ' is missing
 (microtype)             in font `\TU/ParsiMatn(0)/m/it/8'.
 (microtype)             Ignoring protrusion settings for this character.
 LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/m/it' will be
-(Font)              scaled to size 5.69998pt on input line 53.
+(Font)              scaled to size 5.69998pt on input line 55.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
 
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
@@ -4488,27 +4488,27 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-8.69669pt}.
 
 [5]
-\endL or \endR problem (2 missing, 0 extra) detected at line 61
+\endL or \endR problem (2 missing, 0 extra) detected at line 63
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
 
 
-\endL or \endR problem (0 missing, 2 extra) detected at line 61
+\endL or \endR problem (0 missing, 2 extra) detected at line 63
 [][][] [][][][][]
  []
 
 
-\endL or \endR problem (2 missing, 0 extra) detected at line 62
+\endL or \endR problem (2 missing, 0 extra) detected at line 64
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
 
 
-\endL or \endR problem (0 missing, 2 extra) detected at line 62
+\endL or \endR problem (0 missing, 2 extra) detected at line 64
 [][][] [][][][][]
  []
 
 
-Overfull \hbox (17.17664pt too wide) in paragraph at lines 62--63
+Overfull \hbox (17.17664pt too wide) in paragraph at lines 64--65
 []\TU/ParsiMatn(0)/m/n/10.95 مستقل، سازمان‌های نظارتیِ مدنی، و–همان‌گونه که در 
 بخشِ بعد بحث می‌شود–احزابِ سیاسیِ برنامه‌محور،[]
  []
@@ -4540,26 +4540,19 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
 [7]
-\endL or \endR problem (2 missing, 0 extra) detected at line 105
- [][][]$\U/msa/m/n/10.95 I$[][]
+\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
+e
+[][][][] 
  []
 
 
-\endL or \endR problem (0 missing, 2 extra) detected at line 105
-[][][] [][][][][]
- []
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-
-\endL or \endR problem (2 missing, 0 extra) detected at line 106
- [][][]$\U/msa/m/n/10.95 I$[][]
- []
-
-
-\endL or \endR problem (0 missing, 2 extra) detected at line 106
-[][][] [][][][][]
- []
-
-
+[8]
 \endL or \endR problem (2 missing, 0 extra) detected at line 107
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -4590,95 +4583,115 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+\endL or \endR problem (2 missing, 0 extra) detected at line 110
+ [][][]$\U/msa/m/n/10.95 I$[][]
+ []
+
+
+\endL or \endR problem (0 missing, 2 extra) detected at line 110
+[][][] [][][][][]
+ []
+
+
+\endL or \endR problem (2 missing, 0 extra) detected at line 111
+ [][][]$\U/msa/m/n/10.95 I$[][]
+ []
+
+
+\endL or \endR problem (0 missing, 2 extra) detected at line 111
+[][][] [][][][][]
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 رقابت کاملاً آزاد،[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 صلاحیت‌سنجی حداقلی[]
  []
 
 
-Underfull \hbox (badness 6625) in paragraph at lines 138--138
+Underfull \hbox (badness 6625) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 و غیرگزینشی، رسانهٔ آزاد،[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 جابه‌جایی مسالمت‌آمیز[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 نروژ، نیوزیلند، اروگوئه،[]
  []
 
 
-Underfull \hbox (badness 5893) in paragraph at lines 138--138
+Underfull \hbox (badness 5893) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 رقابت واقعی اما با برخی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 هند، آفریقای جنوبی[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 پساآپارتاید، بسیاری از[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 دموکراسی‌های نوظهور[]
  []
 
 
-Underfull \hbox (badness 5133) in paragraph at lines 138--138
+Underfull \hbox (badness 5133) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 رقابت محدود و نامتقارن؛[]
  []
 
 
-Underfull \hbox (badness 1496) in paragraph at lines 138--138
+Underfull \hbox (badness 1496) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 روسیه (دهه \TU/ParsiMatn(1)/m/n/10.95 ۲۰۰۰\TU/P
 arsiMatn(0)/m/n/10.95 )، ترکیه[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 (دهه \TU/ParsiMatn(1)/m/n/10.95 ۲۰۱۰\TU/ParsiMatn(
 0)/m/n/10.95 -‏\TU/ParsiMatn(1)/m/n/10.95 ۲۰۲۰\TU/ParsiMatn(0)/m/n/10.95 )،[]
  []
 
 
-Underfull \hbox (badness 7925) in paragraph at lines 138--138
+Underfull \hbox (badness 7925) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 مجارستان پس از \TU/ParsiMatn(1)/m/n/10.95 ۲۰۱۰\TU/
 ParsiMatn(0)/m/n/10.95 ،[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 [][]|\TU/ParsiMatn(0)/m/n/10.95 نتیجه از پیش تعیین‌شده؛[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 نامزدها عملاً از یک[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 طیف گزینش‌شده یا[]
  []
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 138--138
+Underfull \hbox (badness 10000) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 تک‌جناحی‌اند؛ رأی‌گیری[]
  []
 
 
-Underfull \hbox (badness 3281) in paragraph at lines 138--138
+Underfull \hbox (badness 3281) in paragraph at lines 140--140
 []\TU/ParsiMatn(0)/m/n/10.95 صرفاً آیین مشروعیت‌بخشی[]
  []
 
@@ -4695,7 +4708,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[8]
+[9]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4708,7 +4721,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[9]) (chapters/ch02-theories.tex
+[10]) (chapters/ch02-theories.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4721,9 +4734,9 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[10]
+[11]
 فصل 2.
-[11
+[12
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -4738,7 +4751,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[12]
+[13]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4751,7 +4764,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[13]
+[14]
 Underfull \hbox (badness 10000) in paragraph at lines 66--66
 [][]|\TU/ParsiMatn(0)/m/n/10.95 به‌رسمیت‌شناسیِ رقیب[]
  []
@@ -4783,7 +4796,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[14]
+[15]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4796,7 +4809,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[15]
+[16]
 Underfull \hbox (badness 1881) in paragraph at lines 97--98
 []\TU/ParsiMatn(0)/m/n/10.95 یا برون از قدرت، به تمرینِ مداومِ سیاست‌ورزی–تدوین
 ِ برنامه‌های سیاستیِ جایگزین،[]
@@ -4818,7 +4831,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[16]) (chapters/ch03-model.tex
+[17]) (chapters/ch03-model.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4831,9 +4844,9 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[17]
+[18]
 فصل 3.
-[18
+[19
 
 ]
 Underfull \hbox (badness 1484) in paragraph at lines 33--33
@@ -4934,19 +4947,6 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[19]
-\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
-e
-[][][][] 
- []
-
-
-Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
-
 [20]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
@@ -4961,6 +4961,19 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
 [21]
+\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
+e
+[][][][] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
+
+[22]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
@@ -4976,7 +4989,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[22]
+[23]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -4989,7 +5002,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[23]
+[24]
 Missing character: There is no í in font Parsi Matn/OT:script=latn;language=dfl
 t;script=arab;mapping=persian-tex-text;!
 Missing character: There is no í in font Parsi Matn/OT:script=latn;language=dfl
@@ -5039,11 +5052,11 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[24] [25
+[25] [26
 
 ] (chapters/ch04-legal.tex
 فصل 4.
-[26
+[27
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -5058,7 +5071,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[27]
+[28]
 \endL or \endR problem (2 missing, 0 extra) detected at line 43
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -5111,7 +5124,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[28]
+[29]
 \endL or \endR problem (2 missing, 0 extra) detected at line 73
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -5144,7 +5157,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[29]
+[30]
 Underfull \hbox (badness 5667) in paragraph at lines 112--112
 [][]|\TU/ParsiMatn(0)/m/n/10 شرط «رجال مذهبی-سیاسی» (اصل \TU/ParsiMatn(1)/m/n/1
 0 ۱۱۵\TU/ParsiMatn(0)/m/n/10 )؛ تفسیر[]
@@ -5166,20 +5179,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[30]) (chapters/ch05-history.tex
-\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
-e
-[][][][] 
- []
-
-
-Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
-
-[31]
+[31]) (chapters/ch05-history.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5193,6 +5193,19 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
 [32]
+\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
+e
+[][][][] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
+
+[33]
 فصل 5.
 Package microtype Info: Character `\AE ' is missing
 (microtype)             in font `\TU/ParsiMatn(1)/b/n/20.74'.
@@ -5254,7 +5267,7 @@ Overfull \hbox (4.3689pt too wide) in alignment at lines 30--45
  [] [] [] [] [] 
  []
 
-[33
+[34
 
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -5272,7 +5285,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[34]
+[35]
 Package pgfplots info on input line 67: Using 'lua backend=false' for axis: x c
 oord trafo unsupported.
 
@@ -5288,7 +5301,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[35]
+[36]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
 
@@ -5304,7 +5317,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[36]
+[37]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5317,7 +5330,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[37]
+[38]
 Underfull \hbox (badness 2644) in paragraph at lines 166--166
 [][]|\TU/ParsiMatn(0)/m/n/10 برگزاری در فضای پرتنشِ ماه‌های نخست پساانقلاب و[]
  []
@@ -5338,7 +5351,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[38]) (chapters/ch06-analysis.tex
+[39]) (chapters/ch06-analysis.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5351,7 +5364,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[39]
+[40]
 فصل 6.
 
 \endL or \endR problem (2 missing, 0 extra) detected at line 13
@@ -5388,7 +5401,7 @@ tn(0)/m/n/10.95 –‏\TU/ParsiMatn(1)/m/n/10.95 ۱۳۶۰ \TU/ParsiMatn(0)/m/n/1
 گیری،[]
  []
 
-[40
+[41
 
 ]
 \endL or \endR problem (2 missing, 0 extra) detected at line 26
@@ -5441,7 +5454,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[41]
+[42]
 Underfull \hbox (badness 10000) in paragraph at lines 57--57
 [][]|\TU/ParsiMatn(0)/m/n/10 پایان دهه بازسازی، خستگی از تعدیل[]
  []
@@ -5479,7 +5492,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[42]
+[43]
 \endL or \endR problem (2 missing, 0 extra) detected at line 73
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -5532,7 +5545,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[43]
+[44]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5545,7 +5558,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[44]
+[45]
 \endL or \endR problem (2 missing, 0 extra) detected at line 115
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -5583,12 +5596,12 @@ e
 
 
 Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 22.69669pt, for example:
-(fancyhdr)                \setlength{\headheight}{22.69669pt}.
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-8.69669pt}.
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[45]
+[46]
 \endL or \endR problem (2 missing, 0 extra) detected at line 129
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -5641,7 +5654,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[46]) (chapters/ch07-periodization.tex
+[47]) (chapters/ch07-periodization.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5654,9 +5667,9 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[47]
+[48]
 فصل 7.
-[48
+[49
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -5671,7 +5684,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[49]
+[50]
 Underfull \hbox (badness 10000) in paragraph at lines 83--83
 [][]|\TU/ParsiMatn(0)/m/n/10 بالا (میان جریان‌های[]
  []
@@ -5734,7 +5747,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[50]
+[51]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5747,13 +5760,13 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[51] [52
+[52] [53
 
 ] (chapters/ch08-conclusion.tex
 فصل 8.
 Package pgfplots info on input line 48: Using 'lua backend=false' for axis: x c
 oord trafo unsupported.
-[53
+[54
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -5768,7 +5781,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[54]
+[55]
 \endL or \endR problem (2 missing, 0 extra) detected at line 71
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -5812,12 +5825,12 @@ e
 
 
 Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 22.1254pt, for example:
-(fancyhdr)                \setlength{\headheight}{22.1254pt}.
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
 (fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-8.1254pt}.
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[55]
+[56]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5830,7 +5843,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[56]
+[57]
 Package microtype Info: Character `\AE ' is missing
 (microtype)             in font `\TU/ParsiMatn(1)/m/it/10.95'.
 (microtype)             Ignoring protrusion settings for this character.
@@ -5859,7 +5872,20 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[57]
+[58]
+\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
+e
+[][][][] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 22.1254pt, for example:
+(fancyhdr)                \setlength{\headheight}{22.1254pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-8.1254pt}.
+
+[59])
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -5872,24 +5898,11 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[58])
-\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
-e
-[][][][] 
- []
-
-
-Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
-
-[59] [60
+[60] [61
 
 ] (appendices/app-indices.tex
 پیوست آ.
-[61
+[62
 
 ]
 Missing character: There is no í in font Parsi Matn/OT:script=latn;language=dfl
@@ -5913,7 +5926,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-8.1254pt}.
 
-[62]
+[63]
 Underfull \hbox (badness 10000) in paragraph at lines 43--43
 [][]|\TU/ParsiMatn(0)/m/n/10 چهار دسته: کامل، ناقص، ترکیبی،[]
  []
@@ -5951,9 +5964,9 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-8.1254pt}.
 
-[63]
+[64]
 پیوست ب.
-[64
+[65
 
 ]
 \endL or \endR problem (2 missing, 0 extra) detected at line 19
@@ -6022,7 +6035,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[65]) (appendices/app-agency.tex
+[66]) (appendices/app-agency.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6035,9 +6048,9 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[66]
+[67]
 پیوست پ.
-[67
+[68
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -6052,7 +6065,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[68]
+[69]
 Overfull \hbox (1.96657pt too wide) in paragraph at lines 57--58
 []\TU/ParsiMatn(0)/m/n/10.95 داوطلبانه در مهارِ خطرِ استبدادِ اکثریت مطرح کرده 
 بود. تجربهٔ عضویت‌های چندگانه و متکثر در چنین تشکل‌هایی،[]
@@ -6071,7 +6084,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[69]
+[70]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6084,7 +6097,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[70]
+[71]
 LaTeX Font Info:    Font shape `TU/TimesNewRoman(0)/m/it' will be
 (Font)              scaled to size 10.40245pt on input line 70.
 
@@ -6100,7 +6113,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[71]
+[72]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6113,7 +6126,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[72]
+[73]
 Overfull \hbox (4.7581pt too wide) in paragraph at lines 104--105
 []\TU/ParsiMatn(0)/m/n/10.95 بینجامد؛ بلکه باید به تلاش برای ساختنِ زیرساخت‌های
  \TU/ParsiMatn(0)/m/it/10.95 غیرانتخاباتیِ \TU/ParsiMatn(0)/m/n/10.95 عاملیت–جا
@@ -6139,7 +6152,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[73]) (appendices/app-turningpoints.tex
+[74]) (appendices/app-turningpoints.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6152,9 +6165,9 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[74]
+[75]
 پیوست ت.
-[75
+[76
 
 ]
 \endL or \endR problem (2 missing, 0 extra) detected at line 19
@@ -6209,7 +6222,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[76]
+[77]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6222,7 +6235,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[77]) (appendices/app-parties.tex
+[78]) (appendices/app-parties.tex
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6235,7 +6248,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[78]
+[79]
 پیوست ث.
 
 Overfull \hbox (19.06929pt too wide) in paragraph at lines 1--1
@@ -6248,7 +6261,7 @@ Underfull \hbox (badness 4193) in paragraph at lines 30--30
 [][]|\TU/ParsiMatn(0)/m/n/10 سازمان چریک‌های فدایی خلق[]
  []
 
-[79
+[80
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -6263,7 +6276,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[80]
+[81]
 Overfull \hbox (5.54591pt too wide) in paragraph at lines 57--58
 []\TU/ParsiMatn(0)/m/n/10.95 سیاسی، جامعهٔ مدنی، و آزادی‌های مدنی به‌جای عدالتِ
  اقتصادیِ صرف)، به جریانِ \TU/ParsiMatn(0)/b/n/10.95 اصلاح‌طلب \TU/ParsiMatn(0)
@@ -6324,7 +6337,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[81]
+[82]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6337,7 +6350,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[82]
+[83]
 Underfull \hbox (badness 10000) in paragraph at lines 126--126
 [][]|\TU/ParsiMatn(0)/m/n/10 رقابتِ عمدتاً درونِ طیفِ اصول‌گرا؛ حضورِ محدود و ن
 امطمئنِ[]
@@ -6356,7 +6369,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[83]
+[84]
 پیوست ج.
 
 \endL or \endR problem (2 missing, 0 extra) detected at line 9
@@ -6455,7 +6468,7 @@ Package microtype Info: Character `\textquestiondown ' is missing
 [][][] [][][][][]
  []
 
-[84
+[85
 
 ]
 \endL or \endR problem (2 missing, 0 extra) detected at line 17
@@ -6602,7 +6615,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[85]
+[86]
 \endL or \endR problem (2 missing, 0 extra) detected at line 42
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -6731,7 +6744,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[86]
+[87]
 \endL or \endR problem (2 missing, 0 extra) detected at line 57
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -6844,7 +6857,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[87]
+[88]
 \endL or \endR problem (2 missing, 0 extra) detected at line 77
  [][][]$\U/msa/m/n/10.95 I$[][]
  []
@@ -6954,12 +6967,12 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[88]
+[89]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
 (hyperref)                be the same. Added a new anchor on input line 8.
 
-[89
+[90
 
 ]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
@@ -6974,7 +6987,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[90]
+[91]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -6987,7 +7000,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[91])
+[92])
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -7000,24 +7013,11 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[92] [93
+[93] [94
 
 
 
 ]
-\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
-e
-[][][][] 
- []
-
-
-Package fancyhdr Warning: \headheight is too small (14.0pt): 
-(fancyhdr)                Make it at least 21.99997pt, for example:
-(fancyhdr)                \setlength{\headheight}{21.99997pt}.
-(fancyhdr)                You might also make \topmargin smaller:
-(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
-
-[94]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -7056,8 +7056,36 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[97] [98
+[97]
+\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
+e
+[][][][] 
+ []
 
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
+
+[98] [99
+
+
+]
+\endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
+e
+[][][][] 
+ []
+
+
+Package fancyhdr Warning: \headheight is too small (14.0pt): 
+(fancyhdr)                Make it at least 21.99997pt, for example:
+(fancyhdr)                \setlength{\headheight}{21.99997pt}.
+(fancyhdr)                You might also make \topmargin smaller:
+(fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
+
+[100
 
 ]
 runsystem(makeindex main.idx)...executed safely (allowed).
@@ -7076,15 +7104,14 @@ Overfull \hbox (11.62904pt too wide) in paragraph at lines 44--46
 /10.95 )،[]
  []
 
-[99
-
+[101
 
 
 ]
-Overfull \hbox (1.32014pt too wide) in paragraph at lines 84--86
+Overfull \hbox (1.29875pt too wide) in paragraph at lines 84--86
 [][]\TU/ParsiMatn(0)/b/n/10.95 دموکراسیِ تفویضی \TU/ParsiMatn(0)/m/n/10.95 ([]\
 TU/TimesNewRoman(0)/m/n/10.95 delegative democracy[]\TU/ParsiMatn(0)/m/n/10.95 
-)، \TU/ParsiMatn(1)/m/n/10.95 ۶۴ []
+)، \TU/ParsiMatn(1)/m/n/10.95 ۶۵ []
  []
 
 
@@ -7113,7 +7140,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[100]
+[102]
 \endL or \endR problem (0 missing, 1 extra) has occurred while \output is activ
 e
 [][][][] 
@@ -7126,7 +7153,7 @@ Package fancyhdr Warning: \headheight is too small (14.0pt):
 (fancyhdr)                You might also make \topmargin smaller:
 (fancyhdr)                \addtolength{\topmargin}{-7.99997pt}.
 
-[101
+[103
 
 ]) (main.aux)
  ***********
@@ -7140,12 +7167,12 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 57344 strings out of 402982
- 1361575 string characters out of 5452821
- 2488116 words of memory out of 5000000
- 85035 multiletter control sequences out of 15000+600000
+ 57347 strings out of 402982
+ 1361624 string characters out of 5452821
+ 2488122 words of memory out of 5000000
+ 85038 multiletter control sequences out of 15000+600000
  639126 words of font info for 204 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
- 93i,15n,99p,1695b,5673s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 93i,15n,99p,1695b,5671s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on main.pdf (135 pages).
+Output written on main.pdf (137 pages).

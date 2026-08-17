@@ -165,7 +165,7 @@ def i11():
     body += tag("درونِ کتاب", color=GOLD)
     body += multiline(IW/2, 260, ["حقیقت در ۸ فصل"], size=52, color=GOLD, weight=900)
     body += subhead(["مدل‌ها، داده‌ها، و تحلیل‌های عمیق", "برایِ فهمِ نهادِ انتخابات در ایران"], y=340, size=22)
-    body += stat_box(150, 460, 350, 190, "۵۱+", "نمودار و جدولِ مستند", color=GOLD, value_size=46)
+    body += stat_box(150, 460, 350, 190, "۵۲+", "نمودار و جدولِ مستند", color=GOLD, value_size=46)
     body += stat_box(580, 460, 350, 190, "۴۶", "سالِ تاریخِ بررسی‌شده", color=BLUE, value_size=46)
     body += stat_box(150, 680, 350, 190, "۷", "دوره‌ی تاریخیِ متمایز", color=GREEN, value_size=46)
     body += stat_box(580, 680, 350, 190, "۱", "مدلِ اختصاصیِ ارزیابی", color=RED, value_size=46)

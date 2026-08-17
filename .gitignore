@@ -1,0 +1,41 @@
+# --- Unrelated, pre-existing directory (not part of this LaTeX project) ---
+Python/
+
+# --- LaTeX build artifacts ---
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.idx
+*.ilg
+*.ind
+*.ist
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+*.dvi
+*.xdv
+*.nav
+*.snm
+*.vrb
+*.lof
+*.lot
+*.loe
+*.figlist
+*.makefile
+*.auxlock
+
+# --- OS / editor cruft ---
+Thumbs.db
+desktop.ini
+*.bak
+*~
+.DS_Store
+
+# --- Python cache (slide generator scripts) ---
+__pycache__/
+*.pyc
