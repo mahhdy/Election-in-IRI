@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" dir="rtl">
+<defs>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100;300;400;500;700;800;900&amp;display=swap');
+    * { font-family: 'Vazirmatn', sans-serif; }
+  </style>
+  <linearGradient id="mbg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#0d2b34"/>
+    <stop offset="45%" stop-color="#0e1730"/>
+    <stop offset="100%" stop-color="#1a1030"/>
+  </linearGradient>
+  <radialGradient id="glow1" cx="18%" cy="14%" r="55%">
+    <stop offset="0%" stop-color="#26c6da" stop-opacity="0.35"/>
+    <stop offset="100%" stop-color="#26c6da" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glow2" cx="88%" cy="90%" r="50%">
+    <stop offset="0%" stop-color="#7c4dff" stop-opacity="0.28"/>
+    <stop offset="100%" stop-color="#7c4dff" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="mglow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="6" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="mglowsoft" x="-100%" y="-100%" width="300%" height="300%">
+    <feGaussianBlur stdDeviation="60"/>
+  </filter>
+  <filter id="cardsh"><feDropShadow dx="0" dy="6" stdDeviation="14" flood-color="#000" flood-opacity="0.35"/></filter>
+</defs>
+<rect width="1080" height="1080" fill="url(#mbg)"/>
+<rect width="1080" height="1080" fill="url(#glow1)"/>
+<rect width="1080" height="1080" fill="url(#glow2)"/>
+<g opacity="0.12">
+<circle cx="40" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="40" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="130" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="220" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="310" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="400" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="490" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="580" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="670" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="760" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="850" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="940" cy="1030" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="40" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="130" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="220" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="310" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="400" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="490" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="580" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="670" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="760" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="850" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="940" r="1.4" fill="#ffffff"/>
+<circle cx="1030" cy="1030" r="1.4" fill="#ffffff"/>
+</g>
+<rect x="661.0" y="54" width="359.0" height="52" rx="26" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.18)" stroke-width="1.3"/>
+<text x="840.5" y="87" fill="rgba(255,255,255,0.85)" font-size="16.5" font-weight="600" text-anchor="middle">نقاطِ عطف • اسلاید ۶ از ۱۰</text>
+<text x="540.0" y="130" fill="#ef5350" font-size="19" font-weight="700" text-anchor="middle">نقطه‌ی عطفِ ۴ از ۵</text>
+<text x="540.0" y="185" fill="#ffffff" font-size="36" font-weight="900" text-anchor="middle">موج‌هایِ ردِ صلاحیت</text>
+<text x="540.0" y="230" fill="#ef5350" font-size="21" font-weight="700" text-anchor="middle">۱۳۸۳ ، ۱۳۹۸ ، ۱۴۰۰</text>
+<rect x="140.0" y="290" width="800" height="480" rx="22" fill="rgba(255,255,255,0.055)" stroke="rgba(255,255,255,0.14)" stroke-width="1.4" filter="url(#cardsh)"/>
+<rect x="156.0" y="763" width="768" height="5" rx="2.5" fill="#ef5350"/>
+<circle cx="540.0" cy="382" r="62" fill="#ef5350" opacity="0.14" filter="url(#mglowsoft)"/>
+<g filter="url(#mglow)" stroke="#ef5350" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<line x1="520.78" y1="362.78" x2="559.22" y2="401.22"/><line x1="559.22" y1="362.78" x2="520.78" y2="401.22"/><circle cx="540.0" cy="382" r="38.44"/></g>
+<text x="540.0" y="468" fill="#ffffff" font-size="23" font-weight="800" text-anchor="middle">چرا اهمیت دارد؟</text>
+<text x="540.0" y="512.0" fill="rgba(255,255,255,0.82)" font-size="20" font-weight="400" text-anchor="middle">تنگ‌ترشدنِ مستمرِ</text>
+<text x="540.0" y="542.0" fill="rgba(255,255,255,0.82)" font-size="20" font-weight="400" text-anchor="middle">میدانِ رقابتِ رسمی؛</text>
+<text x="540.0" y="572.0" fill="rgba(255,255,255,0.82)" font-size="20" font-weight="400" text-anchor="middle">حذفِ نمایندگانِ وقت</text>
+<text x="540.0" y="602.0" fill="rgba(255,255,255,0.82)" font-size="20" font-weight="400" text-anchor="middle">و چهره‌های شاخصِ</text>
+<text x="540.0" y="632.0" fill="rgba(255,255,255,0.82)" font-size="20" font-weight="400" text-anchor="middle">میانه‌رو</text>
+<text x="540.0" y="1046" fill="rgba(255,255,255,0.4)" font-size="17" font-weight="700" text-anchor="middle">۶ / ۱۰</text>
+</svg>
